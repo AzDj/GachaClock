@@ -1,5 +1,31 @@
 [
     {
+        "title": "致每一个飘游之愿",
+        "type": "角色",
+        "version": "致每一个飘游之愿",
+        "timer": "2026/11/25 00:00:00 ~ 2026/12/16 11:59:59",
+        "s": "洁尔佩塔",
+        "s_imgs": [
+            "https://bbs.hycdn.cn/image/common/20260328/4826366/69c6caaa8beddd4c8ef7b831_96d20048.webp"
+        ],
+        "a": [],
+        "img": "https://bbs.hycdn.cn/image/common/20260328/4826366/69c6caaa8beddd4c8ef7b831_96d20048.webp",
+        "img_path": ""
+    },
+    {
+        "title": "锻砧、行囊与蜜糖",
+        "type": "角色",
+        "version": "锻砧、行囊与蜜糖",
+        "timer": "2026/11/25 00:00:00 ~ 2026/12/23 11:59:59",
+        "s": "小刻",
+        "s_imgs": [
+            "https://bbs.hycdn.cn/image/common/20261125/4634516/6b06457bb3d32b32e2093717_91c496d2.webp"
+        ],
+        "a": [],
+        "img": "https://bbs.hycdn.cn/image/common/20261125/4634516/6b06457bb3d32b32e2093717_91c496d2.webp",
+        "img_path": ""
+    },
+    {
         "title": "烟火邀星河",
         "type": "角色",
         "version": "烟火邀星河",
