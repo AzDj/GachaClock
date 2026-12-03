@@ -1,0 +1,206 @@
+[
+    {
+        "title": "牵翎祈万声",
+        "type": "角色",
+        "timer": [
+            "2026-12-03 10:00:00",
+            "2026-12-21 11:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "秧秧·玄翎",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/80b1525b2f19499d962af2b0e658061920260625.png",
+                "largeImg": "https://prod-alicdn-community.kurobbs.com/forum/3ab67e677e1c4a89933d211b211eea0920260710.png",
+                "img_path": "img/ww/秧秧·玄翎.png"
+            },
+            {
+                "title": "丹瑾",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/6df70ae0b56f48dba3cf7c316436606120261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/丹瑾.png"
+            },
+            {
+                "title": "白芷",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/7221737a9b9545468c5258d9c612fbbc20261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/白芷.png"
+            },
+            {
+                "title": "渊武",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/e086bdf41d724a809b216f84d9bdb6c120261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/渊武.png"
+            }
+        ]
+    },
+    {
+        "title": "斟雨祝荷风",
+        "type": "角色",
+        "timer": [
+            "2026-12-03 10:00:00",
+            "2026-12-21 11:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "穗穗",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/a1a06d946dae4b039e958e799ba0f63e20260625.png",
+                "largeImg": "https://prod-alicdn-community.kurobbs.com/forum/d0b4ffdec3f44d6c84cc697cc646f5bf20260730.png",
+                "img_path": "img/ww/穗穗.png"
+            },
+            {
+                "title": "丹瑾",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/09f2eaf0868444bfa363c088c493e58720261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/丹瑾.png"
+            },
+            {
+                "title": "白芷",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/8aaa90be09384c22b94f2bc94179710620261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/白芷.png"
+            },
+            {
+                "title": "渊武",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/db3b0576572d40b7a91cc5a6bc19d1a820261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/渊武.png"
+            }
+        ]
+    },
+    {
+        "title": "雪色所映千般未来",
+        "type": "角色",
+        "timer": [
+            "2026-12-03 10:00:00",
+            "2026-12-21 11:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "绯雪",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/db07eb93e8e645d8a9968c318a278adc20261202.jpg",
+                "largeImg": "https://prod-alicdn-community.kurobbs.com/forum/7f1b9ec2526f41dc985b64ca16f4402c20260430.png",
+                "img_path": "img/ww/绯雪.png"
+            },
+            {
+                "title": "丹瑾",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/d20f0d67fe8147328c1b92e88fa4ea7520261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/丹瑾.png"
+            },
+            {
+                "title": "白芷",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/cf79708095a14ce9b01d00023684348320261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/白芷.png"
+            },
+            {
+                "title": "渊武",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/902ccea510d94543aee1a6d0dfc26b1220261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/渊武.png"
+            }
+        ]
+    },
+    {
+        "title": "天之苍苍",
+        "type": "武器",
+        "timer": [
+            "2026-12-03 10:00:00",
+            "2026-12-21 11:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "天之苍苍",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/c31ce04998964ed5bd09be18f491d74a20261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/天之苍苍.png"
+            },
+            {
+                "title": "不归孤军",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/31ec252407df41a08ab943132cb3310420261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/不归孤军.png"
+            },
+            {
+                "title": "奇幻变奏",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/3069e5eb8fc0484b984d9c805ea48c5f20261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/奇幻变奏.png"
+            },
+            {
+                "title": "骇行",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/b60f5fa7e89240c68b3cecfe39d77ed620261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/骇行.png"
+            }
+        ]
+    },
+    {
+        "title": "栖霞饮露",
+        "type": "武器",
+        "timer": [
+            "2026-12-03 10:00:00",
+            "2026-12-21 11:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "栖霞饮露",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/2cb755a1c6514439966e5af08f356f3120261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/栖霞饮露.png"
+            },
+            {
+                "title": "不归孤军",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/424dfb4c9fbc4db29ef05182e778708020261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/不归孤军.png"
+            },
+            {
+                "title": "奇幻变奏",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/17821e65a1614ea1864a462389de2a0920261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/奇幻变奏.png"
+            },
+            {
+                "title": "骇行",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/8f3d7980fa8e4c26bee2fe97a87fb6d220261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/骇行.png"
+            }
+        ]
+    },
+    {
+        "title": "灼霜",
+        "type": "武器",
+        "timer": [
+            "2026-12-03 10:00:00",
+            "2026-12-21 10:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "灼霜",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/e70ed5449034445c98a13ade6f77fb8020261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/灼霜.png"
+            },
+            {
+                "title": "不归孤军",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/32e465616e8c4314a1aa2859f995534420261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/不归孤军.png"
+            },
+            {
+                "title": "奇幻变奏",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/d5146f573bd8435f9ca6892975b3286d20261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/奇幻变奏.png"
+            },
+            {
+                "title": "骇行",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/0b4059dac7cd41d7a4679cfb100e9ecf20261202.png",
+                "largeImg": "",
+                "img_path": "img/ww/骇行.png"
+            }
+        ]
+    }
+]

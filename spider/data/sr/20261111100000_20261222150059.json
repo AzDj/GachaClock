@@ -30,27 +30,27 @@
         ]
     },
     {
-        "title": "「铭心之萃•银狼LV.999、火花、爻光」角色活动跃迁",
+        "title": "「铭心之萃•黄泉、丹恒•饮月、景元」角色活动跃迁",
         "type": "角色",
         "timer": [
-            "2026/11/11 10:00:00",
-            "2026/12/02 11:59:59"
+            "2026/12/02 12:00:00",
+            "2026/12/22 15:00:59"
         ],
         "gachas": [
             {
-                "title": "银狼LV.999",
-                "img": "https://patchwiki.biligame.com/images/sr/thumb/e/e5/f70nc18yogu7nw1v4xrmgrc3b5t801j.png/112px-%E9%93%B6%E7%8B%BCLV.999.png",
-                "img_path": "img/sr/银狼LV.999.png"
+                "title": "黄泉",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/e/e8/7s1eiyi9q7kjk4ow4wcov33bjiokhwx.png/112px-%E9%BB%84%E6%B3%89.png",
+                "img_path": "img/sr/黄泉.png"
             },
             {
-                "title": "火花",
-                "img": "https://patchwiki.biligame.com/images/sr/thumb/1/1d/guxpvan8rcg0hoy9rv9upi4kw60kd8z.png/112px-%E7%81%AB%E8%8A%B1.png",
-                "img_path": "img/sr/火花.png"
+                "title": "丹恒•饮月",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/5/5e/hdu1w3gwyaqtfi8ztdu3f13kjfta8rh.png/112px-%E4%B8%B9%E6%81%92%E2%80%A2%E9%A5%AE%E6%9C%88.png",
+                "img_path": "img/sr/丹恒•饮月.png"
             },
             {
-                "title": "爻光",
-                "img": "https://patchwiki.biligame.com/images/sr/thumb/d/dd/g9zc7p0op80hxgy12p7pgbot8wof7bt.png/112px-%E7%88%BB%E5%85%89.png",
-                "img_path": "img/sr/爻光.png"
+                "title": "景元",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/1/11/0s6m58osylvmhiqxpqbqlinww9sxvl0.png/112px-%E6%99%AF%E5%85%83.png",
+                "img_path": "img/sr/景元.png"
             },
             {
                 "title": "艾丝妲",
@@ -103,24 +103,24 @@
         "title": "「溯回忆象」光锥活动跃迁",
         "type": "武器",
         "timer": [
-            "2026/11/11 10:00:00",
-            "2026/12/02 11:59:59"
+            "2026/12/02 12:00:00",
+            "2026/12/22 15:00:59"
         ],
         "gachas": [
             {
-                "title": "欢迎来到银河城",
-                "img": "https://patchwiki.biligame.com/images/sr/thumb/b/bf/ksdznitvv9hb45s8hmg3xlip4eilxfs.png/112px-%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E9%93%B6%E6%B2%B3%E5%9F%8E.png",
-                "img_path": "img/sr/欢迎来到银河城.png"
+                "title": "行于流逝的岸",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/c/cd/aibtuk0o5dt19zp72g0v3ni27ynxxbl.png/112px-%E8%A1%8C%E4%BA%8E%E6%B5%81%E9%80%9D%E7%9A%84%E5%B2%B8.png",
+                "img_path": "img/sr/行于流逝的岸.png"
             },
             {
-                "title": "花花世界迷人眼",
-                "img": "https://patchwiki.biligame.com/images/sr/thumb/f/f3/cgd7w378smjzdhfvjgrrgzctwj64zur.png/112px-%E8%8A%B1%E8%8A%B1%E4%B8%96%E7%95%8C%E8%BF%B7%E4%BA%BA%E7%9C%BC.png",
-                "img_path": "img/sr/花花世界迷人眼.png"
+                "title": "比阳光更明亮的",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/4/40/ap3fv0112aaq2yd07ieac6ezv20w8r2h.png/112px-%E6%AF%94%E9%98%B3%E5%85%89%E6%9B%B4%E6%98%8E%E4%BA%AE%E7%9A%84.png",
+                "img_path": ""
             },
             {
-                "title": "当她决定看见",
-                "img": "https://patchwiki.biligame.com/images/sr/thumb/1/14/n0ysea89xw6wdsu4utz3tuj8wumfjmx.png/112px-%E5%BD%93%E5%A5%B9%E5%86%B3%E5%AE%9A%E7%9C%8B%E8%A7%81.png",
-                "img_path": "img/sr/当她决定看见.png"
+                "title": "拂晓之前",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/8/81/e3yukm7phvszpq69oo727ppjaqtyefu.png/112px-%E6%8B%82%E6%99%93%E4%B9%8B%E5%89%8D.png",
+                "img_path": "img/sr/拂晓之前.png"
             },
             {
                 "title": "宇宙市场趋势",

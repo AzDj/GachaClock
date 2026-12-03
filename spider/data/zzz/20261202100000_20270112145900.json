@@ -1,0 +1,36 @@
+[
+    {
+        "title": "「燃夜为昼」",
+        "type": "角色",
+        "timer": [
+            "2026/12/02 10:00:00",
+            "2027/01/12 14:59:00"
+        ],
+        "gachas": [
+            {
+                "title": "挽昼",
+                "rank": "S",
+                "img": "https://act-upload.mihoyo.com/nap-obc-indep/2026/12/02/76099754/4123809a3977ba094787b1bb98901bc4_3477081773179281939.png",
+                "img_path": "img/zzz/挽昼.png",
+                "display_img_path": "img/zzz/display-three/挽昼.png"
+            }
+        ]
+    },
+    {
+        "title": "「璨光清音」",
+        "type": "角色",
+        "timer": [
+            "2026/12/02 10:00:00",
+            "2027/01/12 14:59:00"
+        ],
+        "gachas": [
+            {
+                "title": "知更鸟",
+                "rank": "S",
+                "img": "https://act-upload.mihoyo.com/nap-obc-indep/2026/12/02/76099754/6269a0e79db987828c80a26c6a7d583e_6632308031437170717.png",
+                "img_path": "img/zzz/知更鸟.png",
+                "display_img_path": "img/zzz/display-three/知更鸟.png"
+            }
+        ]
+    }
+]
