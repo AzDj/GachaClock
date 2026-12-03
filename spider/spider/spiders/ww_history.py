@@ -39,7 +39,18 @@ class WwHistorySpider(scrapy.Spider):
     async def start(self):
         # Scrapy 2.13 起以 start() 取代旧的 start_requests() 钩子；
         # 继续使用旧钩子会导致爬虫启动即结束、静默 0 产出。
-        yield scrapy.Request(self.source_url, callback=self.parse)
+        yield scrapy.Request(self.source_url, callback=self.parse, errback=self.on_download_failed)
+
+    def on_download_failed(self, failure):
+        """下载失败（超时、连接被拒、非 200 响应等）时输出告警。
+
+        项目 LOG_LEVEL 为 WARNING，Scrapy 不会记录这类失败；若不在此告警，
+        0 产出时只剩 run_spider.py 的笼统提示，无法区分网络问题和页面结构变更。
+        """
+        response = getattr(failure.value, "response", None)
+        status = getattr(response, "status", "")
+        suffix = f"（HTTP {status}）" if status else ""
+        print(f"::warning::鸣潮历史页请求失败：{failure.type.__name__}: {failure.value}{suffix}")
 
     def parse(self, response):
         banners = self.extract_banners(response.text)
