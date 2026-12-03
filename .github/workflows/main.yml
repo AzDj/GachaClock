@@ -176,7 +176,10 @@ jobs:
         # 不影响其他游戏的 job，也不会占死 pages 并发组数小时。
         timeout-minutes: 20
         working-directory: spider
-        run: python run_spider.py --games "${{ matrix.game }}" --allow-empty "endfield/history"
+        # allow-empty 名单中的爬虫 0 产出时只告警、保留既有数据文件，不阻塞其他游戏发布：
+        # - endfield/history：设备标识认证偶发失败
+        # - ww/history：bannerhistory.app 偶发无法从 runner 访问（2026-12-03 起，原因待查）
+        run: python run_spider.py --games "${{ matrix.game }}" --allow-empty "endfield/history,ww/history"
 
       - name: 收集本次变更
         if: always()
