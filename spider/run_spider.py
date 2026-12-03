@@ -21,6 +21,10 @@ SPIDER_GROUPS = {
     "zzz": [ZzzSpider, ZzzHistorySpider],
     "sr": [SrSpider, SrHistorySpider, SrRoleSpider],
     "ww": [WwSpider, WwHistorySpider],
+    # 单独运行鸣潮历史爬虫，供本地手动更新使用：bannerhistory.app 拦截
+    # GitHub runner（HTTP 403），CI 上 ww/history 只告警不产出，需要在本机
+    # 执行 `python run_spider.py --games ww-history` 后提交数据。
+    "ww-history": [WwHistorySpider],
     # 首页原神数据使用官方当前卡池接口；历史抓取通过 ys-history 单独运行，避免 meta 写入竞争。
     "ys": [YsMihoyoSpider],
     "ys-history": [YsHistorySpider],
@@ -48,7 +52,7 @@ def parse_args():
     parser.add_argument(
         "--games",
         default=",".join(SPIDER_GROUPS.keys()),
-        help="要抓取的游戏，使用逗号分隔，可选值：zzz,sr,ww,ys,ys-history,arknights,endfield",
+        help="要抓取的游戏，使用逗号分隔，可选值：zzz,sr,ww,ww-history,ys,ys-history,arknights,endfield",
     )
     parser.add_argument(
         "--allow-empty",
