@@ -124,6 +124,13 @@ def test_start_request_reports_download_failure(spider):
         loop.close()
 
     assert request.errback == spider.on_download_failed
+    # 请求头必须覆盖全局的 Chrome/58 标识，且保留浏览器常见的 Accept 头。
+    assert request.headers.get("User-Agent").decode().startswith(
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+    )
+    assert "Chrome/58." not in request.headers.get("User-Agent").decode()
+    assert b"text/html" in request.headers.get("Accept")
+    assert request.headers.get("Accept-Language") == b"zh-CN,zh;q=0.9,en;q=0.8"
 
 
 def test_download_failure_prints_warning_annotation(spider, capsys):
