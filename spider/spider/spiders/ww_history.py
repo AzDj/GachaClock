@@ -36,10 +36,31 @@ class WwHistorySpider(scrapy.Spider):
     )
     banner_start_pattern = re.compile(r'\{"id":"wuwa-')
 
+    # 站点由 Cloudflare 托管。全局 USER_AGENT 是 Chrome/58（2017 年版本），
+    # 是通用爬虫脚本的常见特征，容易被托管规则直接判为机器人；这里对单个
+    # 请求使用完整、现代的浏览器请求头，降低被拦截的概率。
+    browser_headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        ),
+        "Accept": (
+            "text/html,application/xhtml+xml,application/xml;q=0.9,"
+            "image/avif,image/webp,image/apng,*/*;q=0.8"
+        ),
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+        "Upgrade-Insecure-Requests": "1",
+    }
+
     async def start(self):
         # Scrapy 2.13 起以 start() 取代旧的 start_requests() 钩子；
         # 继续使用旧钩子会导致爬虫启动即结束、静默 0 产出。
-        yield scrapy.Request(self.source_url, callback=self.parse, errback=self.on_download_failed)
+        yield scrapy.Request(
+            self.source_url,
+            callback=self.parse,
+            errback=self.on_download_failed,
+            headers=self.browser_headers,
+        )
 
     def on_download_failed(self, failure):
         """下载失败（超时、连接被拒、非 200 响应等）时输出告警。
