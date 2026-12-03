@@ -109,6 +109,38 @@ def test_parse_raises_on_empty_payload(spider):
         list(spider.parse(response))
 
 
+def test_start_request_reports_download_failure(spider):
+    """下载失败必须进入 errback，否则 0 产出时日志里没有任何原因。"""
+    import asyncio
+
+    async def first_request():
+        return await spider.start().__anext__()
+
+    # scrapy 已安装 asyncio reactor，asyncio.run() 会报「事件循环已在运行」。
+    loop = asyncio.new_event_loop()
+    try:
+        request = loop.run_until_complete(first_request())
+    finally:
+        loop.close()
+
+    assert request.errback == spider.on_download_failed
+
+
+def test_download_failure_prints_warning_annotation(spider, capsys):
+    """告警需带异常类型，并区分 HTTP 错误状态与网络层失败。"""
+    from scrapy.http import Response
+    from twisted.python.failure import Failure
+    from scrapy.spidermiddlewares.httperror import HttpError
+
+    spider.on_download_failed(Failure(TimeoutError("timed out")))
+    spider.on_download_failed(Failure(HttpError(Response(spider.source_url, status=403))))
+
+    output = capsys.readouterr().out
+    assert "::warning::鸣潮历史页请求失败：TimeoutError: timed out" in output
+    assert "::warning::鸣潮历史页请求失败：HttpError" in output
+    assert "（HTTP 403）" in output
+
+
 def test_parse_tolerates_preview_banner_with_string_start_at(spider):
     """上游预告条目 startAt 为 ISO 字符串且无角色，不应让整页解析失败。"""
     preview = {
