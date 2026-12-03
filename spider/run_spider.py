@@ -33,6 +33,16 @@ SPIDER_GROUPS = {
 RETRY_FLAG_ENV = "RUN_SPIDER_RETRIED"
 
 
+def build_retry_env(base_env):
+    """构造重试子进程的环境变量，必须真正带上 RETRY_FLAG_ENV 标记。
+
+    不能写成 ``dict(base_env, RETRY_FLAG_ENV="1")``：那样写入的键是字面量
+    ``RETRY_FLAG_ENV`` 而非 ``RUN_SPIDER_RETRIED``，子进程读不到标记会无限重试，
+    不断派生新进程直到 CI 任务超时。
+    """
+    return {**base_env, RETRY_FLAG_ENV: "1"}
+
+
 def parse_args():
     parser = argparse.ArgumentParser(description="按游戏抓取卡池数据")
     parser.add_argument(
@@ -136,7 +146,7 @@ def main():
     if empty_spiders and not os.environ.get(RETRY_FLAG_ENV):
         retry_groups = resolve_retry_groups(empty_spiders)
         print(f"以下爬虫未产出任何数据，疑似瞬时网络故障，自动重试一次：{','.join(retry_groups)}")
-        env = dict(os.environ, RETRY_FLAG_ENV="1")
+        env = build_retry_env(os.environ)
         exit_code = subprocess.call(
             [
                 sys.executable,
