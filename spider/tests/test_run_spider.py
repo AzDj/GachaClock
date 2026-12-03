@@ -1,6 +1,13 @@
+import os
 import unittest
+from contextlib import redirect_stdout
+from io import StringIO
+from unittest import mock
 
+import run_spider
 from run_spider import (
+    RETRY_FLAG_ENV,
+    build_retry_env,
     ensure_spiders_produced_items,
     parse_allow_empty,
     partition_spider_output,
@@ -95,6 +102,55 @@ class ResolveRetryGroupsTest(unittest.TestCase):
         with redirect_stdout(buffer):
             warn_tolerated(["endfield/history"])
         self.assertIn("::warning::endfield/history", buffer.getvalue())
+
+
+class RetryGuardTest(unittest.TestCase):
+    """空产出只允许重试一次；重试子进程必须读到标记后直接判失败。"""
+
+    def setUp(self):
+        self.argv = ["run_spider.py", "--games", "zzz", "--allow-empty", "endfield/history"]
+        # 两个爬虫都 0 产出，复现线上 zzz 换池后整组为空的场景。
+        self.process = mock.Mock()
+        self.process.create_crawler.return_value = FakeCrawler(0)
+        self.patches = [
+            mock.patch.object(run_spider.sys, "argv", self.argv),
+            mock.patch.object(run_spider, "get_project_settings", return_value={}),
+            mock.patch.object(run_spider, "CrawlerProcess", return_value=self.process),
+            mock.patch.dict(os.environ, {RETRY_FLAG_ENV: ""}, clear=False),
+        ]
+        for patch in self.patches:
+            patch.start()
+
+    def tearDown(self):
+        for patch in reversed(self.patches):
+            patch.stop()
+
+    def test_retry_env_carries_guard_flag(self):
+        base = {"PATH": "/usr/bin"}
+        env = build_retry_env(base)
+        self.assertEqual(env[RETRY_FLAG_ENV], "1")
+        self.assertEqual(env["PATH"], "/usr/bin")
+        self.assertEqual(base, {"PATH": "/usr/bin"})
+
+    def test_first_failure_spawns_single_retry_with_flag(self):
+        with mock.patch.object(run_spider.subprocess, "call", return_value=1) as call:
+            with redirect_stdout(StringIO()):
+                with self.assertRaises(SystemExit) as ctx:
+                    run_spider.main()
+        self.assertEqual(ctx.exception.code, 1)
+        self.assertEqual(call.call_count, 1)
+        child_env = call.call_args.kwargs["env"]
+        self.assertEqual(child_env[RETRY_FLAG_ENV], "1")
+        self.assertNotIn("RETRY_FLAG_ENV", child_env)
+
+    def test_retry_subprocess_never_retries_again(self):
+        # 回归：标记生效时不得再派生子进程，否则会无限重试直到 CI 超时。
+        os.environ[RETRY_FLAG_ENV] = "1"
+        with mock.patch.object(run_spider.subprocess, "call") as call:
+            with redirect_stdout(StringIO()):
+                with self.assertRaisesRegex(RuntimeError, "zzz"):
+                    run_spider.main()
+        call.assert_not_called()
 
 
 if __name__ == "__main__":
