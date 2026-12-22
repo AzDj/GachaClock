@@ -1,0 +1,206 @@
+[
+    {
+        "title": "沉溺猩红夜色",
+        "type": "角色",
+        "timer": [
+            "2026-12-22 10:00:00",
+            "2027-01-14 09:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "安娜",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/8ecb2ea54e234f119d8985f8a0dd4b4820261126.png",
+                "largeImg": "https://prod-alicdn-community.kurobbs.com/forum/2724023653194543a29c91dae9eed3d720261222.png",
+                "img_path": "img/ww/安娜.png"
+            },
+            {
+                "title": "炽霞",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/a3c635d5d9df4d7289cf25295bc033e020261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/炽霞.png"
+            },
+            {
+                "title": "莫特斐",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/fb986860e59249d69f7ddc3088935cea20261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/莫特斐.png"
+            },
+            {
+                "title": "灯灯",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/bce26d2812bc40f08c06d854aa10a4d020261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/灯灯.png"
+            }
+        ]
+    },
+    {
+        "title": "飞星自春天启航",
+        "type": "角色",
+        "timer": [
+            "2026-12-22 10:00:00",
+            "2027-01-14 09:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "爱弥斯",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/e5e879615db04166add7a5ad4a88d72120261218.jpg",
+                "largeImg": "https://prod-alicdn-community.kurobbs.com/forum/79842a0777fc4aceb3528d196260f9c020260205.png",
+                "img_path": "img/ww/爱弥斯.png"
+            },
+            {
+                "title": "炽霞",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/129037306fef4cc7b3d72e2c8157a73620261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/炽霞.png"
+            },
+            {
+                "title": "莫特斐",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/0f19f8a7a00b4d6ba8051468e323ca9f20261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/莫特斐.png"
+            },
+            {
+                "title": "灯灯",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/d6ed3518bf054ddca846ce897ac7a65f20261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/灯灯.png"
+            }
+        ]
+    },
+    {
+        "title": "纵使星光于无穷远",
+        "type": "角色",
+        "timer": [
+            "2026-12-22 10:00:00",
+            "2027-01-14 09:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "莫宁",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/610ec03f0f754ca3b15dfdc98a80bd3220251202.png",
+                "largeImg": "https://prod-alicdn-community.kurobbs.com/forum/637dbe29a8614de9ab3317b47895825d20260115.png",
+                "img_path": "img/ww/莫宁.png"
+            },
+            {
+                "title": "炽霞",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/39c00edfff92455bb26e49718265256620261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/炽霞.png"
+            },
+            {
+                "title": "莫特斐",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/d1484f08689a42829ff002a7156e2d0c20261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/莫特斐.png"
+            },
+            {
+                "title": "灯灯",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/2b3252e2b0f846d8abe865e194d9a33f20261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/灯灯.png"
+            }
+        ]
+    },
+    {
+        "title": "魇欲",
+        "type": "武器",
+        "timer": [
+            "2026-12-22 10:00:00",
+            "2027-01-14 09:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "魇欲",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/f2e1513cb190448a83350c89c362ba5f20261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/魇欲.png"
+            },
+            {
+                "title": "异响空灵",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/df8a4577a1534539a19942da6862354820261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/异响空灵.png"
+            },
+            {
+                "title": "不归孤军",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/59d1b45df2304500b66454a91da8021d20261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/不归孤军.png"
+            },
+            {
+                "title": "今州守望",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/023d38d6ca46427ab1a4722f93cfaec520261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/今州守望.png"
+            }
+        ]
+    },
+    {
+        "title": "永远的启明星",
+        "type": "武器",
+        "timer": [
+            "2026-12-22 10:00:00",
+            "2027-01-14 09:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "永远的启明星",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/2b58b0512b364d3b92d736d2010912d320261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/永远的启明星.png"
+            },
+            {
+                "title": "异响空灵",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/0f6c6a8f550f4b4c911d94066e5e025f20261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/异响空灵.png"
+            },
+            {
+                "title": "不归孤军",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/286b5ee9971c47d3a223bd5436c4d7b320261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/不归孤军.png"
+            },
+            {
+                "title": "今州守望",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/2ef36f64f5b349b9b27c3f54ae0d375e20261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/今州守望.png"
+            }
+        ]
+    },
+    {
+        "title": "宙算仪轨",
+        "type": "武器",
+        "timer": [
+            "2026-12-22 10:00:00",
+            "2027-01-14 09:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "宙算仪轨",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/e4b50dc4dc86492ea5b54cc8936e5c0720261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/宙算仪轨.png"
+            },
+            {
+                "title": "异响空灵",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/cd5f2936e05b4e8d9b4688527c7a543b20261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/异响空灵.png"
+            },
+            {
+                "title": "不归孤军",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/55a8c074dad44dd3a70d710ec1851ff420261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/不归孤军.png"
+            },
+            {
+                "title": "今州守望",
+                "img": "https://prod-alicdn-community.kurobbs.com/forum/f0bac42f83ee4534baa0b1256e33eb7720261218.png",
+                "largeImg": "",
+                "img_path": "img/ww/今州守望.png"
+            }
+        ]
+    }
+]
