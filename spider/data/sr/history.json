@@ -1,6 +1,118 @@
 [
     {
         "img": "",
+        "title": "「激浪跃金」角色活动跃迁",
+        "type": "角色",
+        "version": "4.8下半",
+        "timer": "2027/01/13 12:00 ~ 2027/02/01 03:59",
+        "s": "砂金•戏浪",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/0/07/quknrfe0iulxo8afzurl706gb7xz00t.png/45px-%E7%A0%82%E9%87%91%E2%80%A2%E6%88%8F%E6%B5%AA.png"
+        ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「溯回忆象」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.8下半",
+        "timer": "2027/01/13 12:00 ~ 2027/02/01 03:59",
+        "s": "向浪花掷下盛夏",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/a/a1/in4jbydywyqtrgn3spe6z2vm7d8ry6c.png/45px-%E5%90%91%E6%B5%AA%E8%8A%B1%E6%8E%B7%E4%B8%8B%E7%9B%9B%E5%A4%8F.png"
+        ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「晴音和鸣」角色活动跃迁",
+        "type": "角色",
+        "version": "4.8上半",
+        "timer": "4.8版本更新后 ~ 2027/01/13 11:59",
+        "s": "知更鸟•晴歌",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/f/fa/jhnblbtuxw94nitgbzj7h2ugsbofuh6.png/45px-%E7%9F%A5%E6%9B%B4%E9%B8%9F%E2%80%A2%E6%99%B4%E6%AD%8C.png"
+        ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「溯回忆象」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.8上半",
+        "timer": "4.8版本更新后 ~ 2027/01/13 11:59",
+        "s": "你将起身歌唱",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/e/ee/jdjk0okt358krkoe4mgzpi3leit4xro.png/45px-%E4%BD%A0%E5%B0%86%E8%B5%B7%E8%BA%AB%E6%AD%8C%E5%94%B1.png"
+        ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「芳华绝耀」角色活动跃迁",
+        "type": "角色",
+        "version": "4.8上半",
+        "timer": "4.8版本更新后 ~ 2027/02/01 03:59",
+        "s": "耀嘉音",
+        "s_imgs": [],
+        "a": [
+            "娜塔莎",
+            "佩拉",
+            "寒鸦"
+        ],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「流光定影」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.8上半",
+        "timer": "4.8版本更新后 ~ 2027/02/01 03:59",
+        "s": "闪亮如她",
+        "s_imgs": [],
+        "a": [
+            "别让世界静下来",
+            "决心如汗珠般闪耀",
+            "两个人的演唱会"
+        ],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「深海勿扰」角色活动跃迁",
+        "type": "角色",
+        "version": "4.8上半",
+        "timer": "4.8版本更新后 ~ 2027/02/01 03:59",
+        "s": "艾莲",
+        "s_imgs": [],
+        "a": [
+            "娜塔莎",
+            "佩拉",
+            "寒鸦"
+        ],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「流光定影」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.8上半",
+        "timer": "4.8版本更新后 ~ 2027/02/01 03:59",
+        "s": "雨天请勿排班",
+        "s_imgs": [],
+        "a": [
+            "别让世界静下来",
+            "决心如汗珠般闪耀",
+            "两个人的演唱会"
+        ],
+        "img_path": ""
+    },
+    {
+        "img": "",
         "title": "「铭心之萃」角色活动跃迁",
         "type": "角色",
         "version": "4.7下半",
@@ -15,11 +127,7 @@
             "https://patchwiki.biligame.com/images/sr/thumb/5/5e/hdu1w3gwyaqtfi8ztdu3f13kjfta8rh.png/45px-%E4%B8%B9%E6%81%92%E2%80%A2%E9%A5%AE%E6%9C%88.png",
             "https://patchwiki.biligame.com/images/sr/thumb/1/11/0s6m58osylvmhiqxpqbqlinww9sxvl0.png/45px-%E6%99%AF%E5%85%83.png"
         ],
-        "a": [
-            "艾丝妲",
-            "玲可",
-            "驭空"
-        ],
+        "a": [],
         "img_path": ""
     },
     {
@@ -38,11 +146,45 @@
             "https://patchwiki.biligame.com/images/sr/thumb/4/40/ap3fv056aaq2yd07ieac6ezv20w8r2h.png/45px-%E6%AF%94%E9%98%B3%E5%85%89%E6%9B%B4%E6%98%8E%E4%BA%AE%E7%9A%84.png",
             "https://patchwiki.biligame.com/images/sr/thumb/8/81/e3yukm7phvszpq69oo727ppjaqtyefu.png/45px-%E6%8B%82%E6%99%93%E4%B9%8B%E5%89%8D.png"
         ],
-        "a": [
-            "宇宙市场趋势",
-            "天才们的休憩",
-            "黑夜如影随行"
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「铭心之萃」角色活动跃迁",
+        "type": "角色",
+        "version": "4.7上半",
+        "timer": "4.7版本更新后 ~ 2026/12/02 11:59",
+        "s": [
+            "银狼LV.999",
+            "火花",
+            "爻光"
         ],
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/e/e5/f70nc18yogu7nw1v4xrmgrc3b5t801j.png/45px-%E9%93%B6%E7%8B%BCLV.999.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/1/1d/guxpvan8rcg0hoy9rv9upi4kw60kd8z.png/45px-%E7%81%AB%E8%8A%B1.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/d/dd/g9zc7p0op80hxgy12p7pgbot8wof7bt.png/45px-%E7%88%BB%E5%85%89.png"
+        ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「溯回忆象」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.7上半",
+        "timer": "4.7版本更新后 ~ 2026/12/02 11:59",
+        "s": [
+            "欢迎来到银河城",
+            "花花世界迷人眼",
+            "当她决定看见"
+        ],
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/b/bf/ksdznitvv9hb45s8hmg3xlip4eilxfs.png/45px-%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E9%93%B6%E6%B2%B3%E5%9F%8E.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/f/f3/cgd7w378smjzdhfvjgrrgzctwj64zur.png/45px-%E8%8A%B1%E8%8A%B1%E4%B8%96%E7%95%8C%E8%BF%B7%E4%BA%BA%E7%9C%BC.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/1/14/n0ysea89xw6wdsu4utz3tuj8wumfjmx.png/45px-%E5%BD%93%E5%A5%B9%E5%86%B3%E5%AE%9A%E7%9C%8B%E8%A7%81.png"
+        ],
+        "a": [],
         "img_path": ""
     },
     {
@@ -81,52 +223,6 @@
     },
     {
         "img": "",
-        "title": "「铭心之萃」角色活动跃迁",
-        "type": "角色",
-        "version": "4.7上半",
-        "timer": "4.7版本更新后 ~ 2026/12/02 11:59",
-        "s": [
-            "银狼LV.999",
-            "火花",
-            "爻光"
-        ],
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/e/e5/f70nc18yogu7nw1v4xrmgrc3b5t801j.png/45px-%E9%93%B6%E7%8B%BCLV.999.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/1/1d/guxpvan8rcg0hoy9rv9upi4kw60kd8z.png/45px-%E7%81%AB%E8%8A%B1.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/d/dd/g9zc7p0op80hxgy12p7pgbot8wof7bt.png/45px-%E7%88%BB%E5%85%89.png"
-        ],
-        "a": [
-            "艾丝妲",
-            "玲可",
-            "驭空"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「溯回忆象」光锥活动跃迁",
-        "type": "武器",
-        "version": "4.7上半",
-        "timer": "4.7版本更新后 ~ 2026/12/02 11:59",
-        "s": [
-            "欢迎来到银河城",
-            "花花世界迷人眼",
-            "当她决定看见"
-        ],
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/b/bf/ksdznitvv9hb45s8hmg3xlip4eilxfs.png/45px-%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E9%93%B6%E6%B2%B3%E5%9F%8E.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/f/f3/cgd7w378smjzdhfvjgrrgzctwj64zur.png/45px-%E8%8A%B1%E8%8A%B1%E4%B8%96%E7%95%8C%E8%BF%B7%E4%BA%BA%E7%9C%BC.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/1/14/n0ysea89xw6wdsu4utz3tuj8wumfjmx.png/45px-%E5%BD%93%E5%A5%B9%E5%86%B3%E5%AE%9A%E7%9C%8B%E8%A7%81.png"
-        ],
-        "a": [
-            "宇宙市场趋势",
-            "天才们的休憩",
-            "黑夜如影随行"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
         "title": "「我身即刃」角色活动跃迁",
         "type": "角色",
         "version": "4.6下半",
@@ -135,11 +231,7 @@
         "s_imgs": [
             "https://patchwiki.biligame.com/images/sr/thumb/6/6d/fmmvaxj6k2orw5zbw9y3ur7z6b7cdag.png/45px-%E5%8D%83%E5%86%B6%E2%80%A2%E5%88%83.png"
         ],
-        "a": [
-            "青雀",
-            "雪衣",
-            "米沙"
-        ],
+        "a": [],
         "img_path": ""
     },
     {
@@ -152,11 +244,33 @@
         "s_imgs": [
             "https://patchwiki.biligame.com/images/sr/thumb/d/d4/n4cu3qdsxorat732t0eow0aiu4ty6ea.png/45px-%E7%81%BC%E5%B0%BD%E7%82%BC%E7%8B%B1%E7%9A%84%E6%96%B0%E9%AA%B8.png"
         ],
-        "a": [
-            "一场术后对话",
-            "与行星相会",
-            "无边曼舞"
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「韶艾裁英」角色活动跃迁",
+        "type": "角色",
+        "version": "4.6上半",
+        "timer": "4.6版本更新后 ~ 2026/10/21 11:59",
+        "s": "绯英",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/e/eb/cxbonjd73t3awbiv7w19iyztg8nim9k.png/45px-%E7%BB%AF%E8%8B%B1.png"
         ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「溯回忆象」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.6上半",
+        "timer": "4.6版本更新后 ~ 2026/10/21 11:59",
+        "s": "邂逅于下一个花季",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/6/65/k5qsoohh4xowa56314irudnbp2d0rde.png/45px-%E9%82%82%E9%80%85%E4%BA%8E%E4%B8%8B%E4%B8%80%E4%B8%AA%E8%8A%B1%E5%AD%A3.png"
+        ],
+        "a": [],
         "img_path": ""
     },
     {
@@ -185,40 +299,6 @@
         "s": "献给明日的色彩",
         "s_imgs": [
             "https://patchwiki.biligame.com/images/sr/thumb/f/f4/oytd1wtozjyq3pgmwwqlfqgi4rtkb7b.png/45px-%E7%8C%AE%E7%BB%99%E6%98%8E%E6%97%A5%E7%9A%84%E8%89%B2%E5%BD%A9.png"
-        ],
-        "a": [
-            "一场术后对话",
-            "与行星相会",
-            "无边曼舞"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「韶艾裁英」角色活动跃迁",
-        "type": "角色",
-        "version": "4.6上半",
-        "timer": "4.6版本更新后 ~ 2026/10/21 11:59",
-        "s": "绯英",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/e/eb/cxbonjd73t3awbiv7w19iyztg8nim9k.png/45px-%E7%BB%AF%E8%8B%B1.png"
-        ],
-        "a": [
-            "青雀",
-            "雪衣",
-            "米沙"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「溯回忆象」光锥活动跃迁",
-        "type": "武器",
-        "version": "4.6上半",
-        "timer": "4.6版本更新后 ~ 2026/10/21 11:59",
-        "s": "邂逅于下一个花季",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/6/65/k5qsoohh4xowa56314irudnbp2d0rde.png/45px-%E9%82%82%E9%80%85%E4%BA%8E%E4%B8%8B%E4%B8%80%E4%B8%AA%E8%8A%B1%E5%AD%A3.png"
         ],
         "a": [
             "一场术后对话",
@@ -263,18 +343,18 @@
     },
     {
         "img": "",
-        "title": "「长夜狩影」角色活动跃迁",
+        "title": "「虹隽晨昏」角色活动跃迁",
         "type": "角色",
-        "version": "4.5下半",
-        "timer": "2026/09/12 12:00 ~ 2026/09/28 03:59",
-        "s": "不死途",
+        "version": "4.5上半",
+        "timer": "4.5版本更新后 ~ 2026/09/12 11:59",
+        "s": "风堇",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/0/04/oha65dklgc3lfjlmazp0t5la8bdkqll.png/45px-%E4%B8%8D%E6%AD%BB%E9%80%94.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/f/fe/btad3oegk6v46b3xswvvtl370ib8zbm.png/45px-%E9%A3%8E%E5%A0%87.png"
         ],
         "a": [
-            "桑博",
-            "虎克",
-            "桂乃芬"
+            "丹恒",
+            "青雀",
+            "加拉赫"
         ],
         "img_path": ""
     },
@@ -282,16 +362,16 @@
         "img": "",
         "title": "「溯回忆象」光锥活动跃迁",
         "type": "武器",
-        "version": "4.5下半",
-        "timer": "2026/09/12 12:00 ~ 2026/09/28 03:59",
-        "s": "一场谎言的终幕",
+        "version": "4.5上半",
+        "timer": "4.5版本更新后 ~ 2026/09/12 11:59",
+        "s": "愿虹光永驻天空",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/8/8a/38w5dwlm4wvfpkj5sohtc5ocvbti2ww.png/45px-%E4%B8%80%E5%9C%BA%E8%B0%8E%E8%A8%80%E7%9A%84%E7%BB%88%E5%B9%95.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/c/c2/3ntgy78x59gaxaaerxxm4ud0t179dxu.png/45px-%E6%84%BF%E8%99%B9%E5%85%89%E6%B0%B8%E9%A9%BB%E5%A4%A9%E7%A9%BA.png"
         ],
         "a": [
-            "唯有沉默",
-            "此时恰好",
-            "故事的下一页"
+            "梦的蒙太奇",
+            "天才们的问候",
+            "放个短假"
         ],
         "img_path": ""
     },
@@ -321,40 +401,6 @@
         "s": "你将起身歌唱",
         "s_imgs": [
             "https://patchwiki.biligame.com/images/sr/thumb/e/ee/jdjk0okt358krkoe4mgzpi3leit4xro.png/45px-%E4%BD%A0%E5%B0%86%E8%B5%B7%E8%BA%AB%E6%AD%8C%E5%94%B1.png"
-        ],
-        "a": [
-            "梦的蒙太奇",
-            "天才们的问候",
-            "放个短假"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「虹隽晨昏」角色活动跃迁",
-        "type": "角色",
-        "version": "4.5上半",
-        "timer": "4.5版本更新后 ~ 2026/09/12 11:59",
-        "s": "风堇",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/f/fe/btad3oegk6v46b3xswvvtl370ib8zbm.png/45px-%E9%A3%8E%E5%A0%87.png"
-        ],
-        "a": [
-            "丹恒",
-            "青雀",
-            "加拉赫"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「溯回忆象」光锥活动跃迁",
-        "type": "武器",
-        "version": "4.5上半",
-        "timer": "4.5版本更新后 ~ 2026/09/12 11:59",
-        "s": "愿虹光永驻天空",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/c/c2/3ntgy78x59gaxaaerxxm4ud0t179dxu.png/45px-%E6%84%BF%E8%99%B9%E5%85%89%E6%B0%B8%E9%A9%BB%E5%A4%A9%E7%A9%BA.png"
         ],
         "a": [
             "梦的蒙太奇",
@@ -455,6 +501,44 @@
     },
     {
         "img": "",
+        "title": "「铭心之萃」角色活动跃迁",
+        "type": "角色",
+        "version": "4.4上半",
+        "timer": "4.4版本更新后 ~ 2026/08/05 11:59",
+        "s": [
+            "火花",
+            "丹恒•腾荒",
+            "长夜月"
+        ],
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/1/1d/guxpvan8rcg0hoy9rv9upi4kw60kd8z.png/45px-%E7%81%AB%E8%8A%B1.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/2/28/96lbtozg3f95jcjz3w3hrgmqdnq709k.png/45px-%E4%B8%B9%E6%81%92%E2%80%A2%E8%85%BE%E8%8D%92.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/6/6c/qa8t3g4e1iyx0k8mc6gj6nmblljhgoj.png/45px-%E9%95%BF%E5%A4%9C%E6%9C%88.png"
+        ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「真意之汇」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.4上半",
+        "timer": "4.4版本更新后 ~ 2026/08/05 11:59",
+        "s": [
+            "花花世界迷人眼",
+            "纵然山河万程",
+            "致长夜的星光"
+        ],
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/f/f3/cgd7w378smjzdhfvjgrrgzctwj64zur.png/45px-%E8%8A%B1%E8%8A%B1%E4%B8%96%E7%95%8C%E8%BF%B7%E4%BA%BA%E7%9C%BC.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/f/f7/m6y2w1lm19sm5qfmhpa50u5gpgx2mpo.png/45px-%E7%BA%B5%E7%84%B6%E5%B1%B1%E6%B2%B3%E4%B8%87%E7%A8%8B.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/0/05/4xatse14l9zqx8778ne2fakwn9n58kf.png/45px-%E8%87%B4%E9%95%BF%E5%A4%9C%E7%9A%84%E6%98%9F%E5%85%89.png"
+        ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
         "title": "「拓星启明」角色活动跃迁",
         "type": "角色",
         "version": "4.4上半",
@@ -479,52 +563,6 @@
         "s": "当一颗星照亮夜空",
         "s_imgs": [
             "https://patchwiki.biligame.com/images/sr/thumb/d/db/11bye2r19t8nx99f9apw2h7oqmli77l.png/45px-%E5%BD%93%E4%B8%80%E9%A2%97%E6%98%9F%E7%85%A7%E4%BA%AE%E5%A4%9C%E7%A9%BA.png"
-        ],
-        "a": [
-            "谐乐静默之后",
-            "在蓝天下",
-            "「我」的诞生"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「铭心之萃」角色活动跃迁",
-        "type": "角色",
-        "version": "4.4上半",
-        "timer": "4.4版本更新后 ~ 2026/08/05 11:59",
-        "s": [
-            "火花",
-            "丹恒•腾荒",
-            "长夜月"
-        ],
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/1/1d/guxpvan8rcg0hoy9rv9upi4kw60kd8z.png/45px-%E7%81%AB%E8%8A%B1.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/2/28/96lbtozg3f95jcjz3w3hrgmqdnq709k.png/45px-%E4%B8%B9%E6%81%92%E2%80%A2%E8%85%BE%E8%8D%92.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/6/6c/qa8t3g4e1iyx0k8mc6gj6nmblljhgoj.png/45px-%E9%95%BF%E5%A4%9C%E6%9C%88.png"
-        ],
-        "a": [
-            "貊泽",
-            "寒鸦",
-            "希露瓦"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「真意之汇」光锥活动跃迁",
-        "type": "武器",
-        "version": "4.4上半",
-        "timer": "4.4版本更新后 ~ 2026/08/05 11:59",
-        "s": [
-            "花花世界迷人眼",
-            "纵然山河万程",
-            "致长夜的星光"
-        ],
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/f/f3/cgd7w378smjzdhfvjgrrgzctwj64zur.png/45px-%E8%8A%B1%E8%8A%B1%E4%B8%96%E7%95%8C%E8%BF%B7%E4%BA%BA%E7%9C%BC.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/f/f7/m6y2w1lm19sm5qfmhpa50u5gpgx2mpo.png/45px-%E7%BA%B5%E7%84%B6%E5%B1%B1%E6%B2%B3%E4%B8%87%E7%A8%8B.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/0/05/4xatse14l9zqx8778ne2fakwn9n58kf.png/45px-%E8%87%B4%E9%95%BF%E5%A4%9C%E7%9A%84%E6%98%9F%E5%85%89.png"
         ],
         "a": [
             "谐乐静默之后",
@@ -603,40 +641,6 @@
     },
     {
         "img": "",
-        "title": "「我身即刃」角色活动跃迁",
-        "type": "角色",
-        "version": "4.3上半",
-        "timer": "4.3版本更新后 ~ 2026/06/24 11:59",
-        "s": "千冶•刃",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/6/6d/fmmvaxj6k2orw5zbw9y3ur7z6b7cdag.png/45px-%E5%8D%83%E5%86%B6%E2%80%A2%E5%88%83.png"
-        ],
-        "a": [
-            "桑博",
-            "卢卡",
-            "停云"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「流光定影」光锥活动跃迁",
-        "type": "武器",
-        "version": "4.3上半",
-        "timer": "4.3版本更新后 ~ 2026/06/24 11:59",
-        "s": "灼尽炼狱的新骸",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/d/d4/n4cu3qdsxorat732t0eow0aiu4ty6ea.png/45px-%E7%81%BC%E5%B0%BD%E7%82%BC%E7%8B%B1%E7%9A%84%E6%96%B0%E9%AA%B8.png"
-        ],
-        "a": [
-            "晚安与睡颜",
-            "余生的第一天",
-            "鼹鼠党欢迎你"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
         "title": "「光映千翎」角色活动跃迁",
         "type": "角色",
         "version": "4.3上半",
@@ -671,18 +675,18 @@
     },
     {
         "img": "",
-        "title": "「韶艾裁英」角色活动跃迁",
+        "title": "「我身即刃」角色活动跃迁",
         "type": "角色",
-        "version": "4.2下半",
-        "timer": "2026/05/13 12:00 ~ 2026/06/01 03:59",
-        "s": "绯英",
+        "version": "4.3上半",
+        "timer": "4.3版本更新后 ~ 2026/06/24 11:59",
+        "s": "千冶•刃",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/e/eb/cxbonjd73t3awbiv7w19iyztg8nim9k.png/45px-%E7%BB%AF%E8%8B%B1.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/6/6d/fmmvaxj6k2orw5zbw9y3ur7z6b7cdag.png/45px-%E5%8D%83%E5%86%B6%E2%80%A2%E5%88%83.png"
         ],
         "a": [
-            "桂乃芬",
-            "玲可",
-            "素裳"
+            "桑博",
+            "卢卡",
+            "停云"
         ],
         "img_path": ""
     },
@@ -690,16 +694,16 @@
         "img": "",
         "title": "「流光定影」光锥活动跃迁",
         "type": "武器",
-        "version": "4.2下半",
-        "timer": "2026/05/13 12:00 ~ 2026/06/01 03:59",
-        "s": "邂逅于下一个花季",
+        "version": "4.3上半",
+        "timer": "4.3版本更新后 ~ 2026/06/24 11:59",
+        "s": "灼尽炼狱的新骸",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/6/65/k5qsoohh4xowa56314irudnbp2d0rde.png/45px-%E9%82%82%E9%80%85%E4%BA%8E%E4%B8%8B%E4%B8%80%E4%B8%AA%E8%8A%B1%E5%AD%A3.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/d/d4/n4cu3qdsxorat732t0eow0aiu4ty6ea.png/45px-%E7%81%BC%E5%B0%BD%E7%82%BC%E7%8B%B1%E7%9A%84%E6%96%B0%E9%AA%B8.png"
         ],
         "a": [
-            "论剑",
-            "记忆中的模样",
-            "同一种心情"
+            "晚安与睡颜",
+            "余生的第一天",
+            "鼹鼠党欢迎你"
         ],
         "img_path": ""
     },
@@ -751,6 +755,86 @@
     },
     {
         "img": "",
+        "title": "「韶艾裁英」角色活动跃迁",
+        "type": "角色",
+        "version": "4.2下半",
+        "timer": "2026/05/13 12:00 ~ 2026/06/01 03:59",
+        "s": "绯英",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/e/eb/cxbonjd73t3awbiv7w19iyztg8nim9k.png/45px-%E7%BB%AF%E8%8B%B1.png"
+        ],
+        "a": [
+            "桂乃芬",
+            "玲可",
+            "素裳"
+        ],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「流光定影」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.2下半",
+        "timer": "2026/05/13 12:00 ~ 2026/06/01 03:59",
+        "s": "邂逅于下一个花季",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/6/65/k5qsoohh4xowa56314irudnbp2d0rde.png/45px-%E9%82%82%E9%80%85%E4%BA%8E%E4%B8%8B%E4%B8%80%E4%B8%AA%E8%8A%B1%E5%AD%A3.png"
+        ],
+        "a": [
+            "论剑",
+            "记忆中的模样",
+            "同一种心情"
+        ],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「铭心之萃」角色活动跃迁",
+        "type": "角色",
+        "version": "4.2上半",
+        "timer": "4.2版本更新后 ~ 2026/05/13 11:59",
+        "s": [
+            "大丽花",
+            "遐蝶",
+            "流萤"
+        ],
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/1/1c/nxx3bwgqdwdsp7k9dj0z5jxumr8a32h.png/45px-%E5%A4%A7%E4%B8%BD%E8%8A%B1.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/8/81/johi69tjqhfyngs4cfkfsu2w8bomyiy.png/45px-%E9%81%90%E8%9D%B6.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/6/6e/loo8cnidyavnbgut84xmcgth6vdl5a0.png/45px-%E6%B5%81%E8%90%A4.png"
+        ],
+        "a": [
+            "加拉赫",
+            "雪衣",
+            "虎克"
+        ],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「真意之汇」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.2上半",
+        "timer": "4.2版本更新后 ~ 2026/05/13 11:59",
+        "s": [
+            "勿忘她的火焰",
+            "让告别，更美一些",
+            "梦应归于何处"
+        ],
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/1/1b/pgn803kkzah3x90ctxadm4xkk6f3z0a.png/45px-%E5%8B%BF%E5%BF%98%E5%A5%B9%E7%9A%84%E7%81%AB%E7%84%B0.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/3/3e/9rr2he9qn24t42twe0ij29w46rakykt.png/45px-%E8%AE%A9%E5%91%8A%E5%88%AB%EF%BC%8C%E6%9B%B4%E7%BE%8E%E4%B8%80%E4%BA%9B.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/9/97/9hgw5hentvblnrhzra15e143qbtjdv1.png/45px-%E6%A2%A6%E5%BA%94%E5%BD%92%E4%BA%8E%E4%BD%95%E5%A4%84.png"
+        ],
+        "a": [
+            "芳华待灼",
+            "铭记于心的约定",
+            "猎物的视线"
+        ],
+        "img_path": ""
+    },
+    {
+        "img": "",
         "title": "「无敌玩家」角色活动跃迁",
         "type": "角色",
         "version": "4.2上半",
@@ -785,44 +869,6 @@
     },
     {
         "img": "",
-        "title": "「铭心之萃」角色活动跃迁",
-        "type": "角色",
-        "version": "4.2上半",
-        "timer": "4.2版本更新后 ~ 2026/05/13 11:59",
-        "s": [
-            "大丽花",
-            "遐蝶",
-            "流萤"
-        ],
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/1/1c/nxx3bwgqdwdsp7k9dj0z5jxumr8a32h.png/45px-%E5%A4%A7%E4%B8%BD%E8%8A%B1.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/8/81/johi69tjqhfyngs4cfkfsu2w8bomyiy.png/45px-%E9%81%90%E8%9D%B6.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/6/6e/loo8cnidyavnbgut84xmcgth6vdl5a0.png/45px-%E6%B5%81%E8%90%A4.png"
-        ],
-        "a": [],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「真意之汇」光锥活动跃迁",
-        "type": "武器",
-        "version": "4.2上半",
-        "timer": "4.2版本更新后 ~ 2026/05/13 11:59",
-        "s": [
-            "勿忘她的火焰",
-            "让告别，更美一些",
-            "梦应归于何处"
-        ],
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/1/1b/pgn803kkzah3x90ctxadm4xkk6f3z0a.png/45px-%E5%8B%BF%E5%BF%98%E5%A5%B9%E7%9A%84%E7%81%AB%E7%84%B0.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/3/3e/9rr2he9qn24t42twe0ij29w46rakykt.png/45px-%E8%AE%A9%E5%91%8A%E5%88%AB%EF%BC%8C%E6%9B%B4%E7%BE%8E%E4%B8%80%E4%BA%9B.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/9/97/9hgw5hentvblnrhzra15e143qbtjdv1.png/45px-%E6%A2%A6%E5%BA%94%E5%BD%92%E4%BA%8E%E4%BD%95%E5%A4%84.png"
-        ],
-        "a": [],
-        "img_path": ""
-    },
-    {
-        "img": "",
         "title": "「扬尘孤星」角色活动跃迁",
         "type": "角色",
         "version": "4.1下半",
@@ -831,11 +877,7 @@
         "s_imgs": [
             "https://patchwiki.biligame.com/images/sr/thumb/d/da/5wtfcz4garqrmk9k3jbq0vc5x45lgu3.png/45px-%E6%B3%A2%E6%8F%90%E6%AC%A7.png"
         ],
-        "a": [
-            "艾丝妲",
-            "貊泽",
-            "米沙"
-        ],
+        "a": [],
         "img_path": ""
     },
     {
@@ -848,11 +890,33 @@
         "s_imgs": [
             "https://patchwiki.biligame.com/images/sr/thumb/f/ff/i0df57yj4zoqi9ij944mc20innski09.png/45px-%E9%A9%B6%E5%90%91%E7%AC%AC%E4%BA%8C%E6%AC%A1%E7%94%9F%E5%91%BD.png"
         ],
-        "a": [
-            "别让世界静下来",
-            "黑夜如影随行",
-            "梦的蒙太奇"
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「虹隽晨昏」角色活动跃迁",
+        "type": "角色",
+        "version": "4.1上半",
+        "timer": "4.1版本更新后 ~ 2026/04/08 11:59",
+        "s": "风堇",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/f/fe/btad3oegk6v46b3xswvvtl370ib8zbm.png/45px-%E9%A3%8E%E5%A0%87.png"
         ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「溯回忆象」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.1上半",
+        "timer": "4.1版本更新后 ~ 2026/04/08 11:59",
+        "s": "愿虹光永驻天空",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/c/c2/3ntgy78x59gaxaaerxxm4ud0t179dxu.png/45px-%E6%84%BF%E8%99%B9%E5%85%89%E6%B0%B8%E9%A9%BB%E5%A4%A9%E7%A9%BA.png"
+        ],
+        "a": [],
         "img_path": ""
     },
     {
@@ -891,74 +955,6 @@
     },
     {
         "img": "",
-        "title": "「虹隽晨昏」角色活动跃迁",
-        "type": "角色",
-        "version": "4.1上半",
-        "timer": "4.1版本更新后 ~ 2026/04/08 11:59",
-        "s": "风堇",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/f/fe/btad3oegk6v46b3xswvvtl370ib8zbm.png/45px-%E9%A3%8E%E5%A0%87.png"
-        ],
-        "a": [
-            "艾丝妲",
-            "貊泽",
-            "米沙"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「溯回忆象」光锥活动跃迁",
-        "type": "武器",
-        "version": "4.1上半",
-        "timer": "4.1版本更新后 ~ 2026/04/08 11:59",
-        "s": "愿虹光永驻天空",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/c/c2/3ntgy78x59gaxaaerxxm4ud0t179dxu.png/45px-%E6%84%BF%E8%99%B9%E5%85%89%E6%B0%B8%E9%A9%BB%E5%A4%A9%E7%A9%BA.png"
-        ],
-        "a": [
-            "别让世界静下来",
-            "黑夜如影随行",
-            "梦的蒙太奇"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「狂欢企划」角色活动跃迁",
-        "type": "角色",
-        "version": "4.0下半",
-        "timer": "2026/03/03 12:00 ~ 2026/03/24 15:00",
-        "s": "火花",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/1/1d/guxpvan8rcg0hoy9rv9upi4kw60kd8z.png/45px-%E7%81%AB%E8%8A%B1.png"
-        ],
-        "a": [
-            "佩拉",
-            "寒鸦",
-            "青雀"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「流光定影」光锥活动跃迁",
-        "type": "武器",
-        "version": "4.0下半",
-        "timer": "2026/03/03 12:00 ~ 2026/03/24 15:00",
-        "s": "花花世界迷人眼",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/f/f3/cgd7w378smjzdhfvjgrrgzctwj64zur.png/45px-%E8%8A%B1%E8%8A%B1%E4%B8%96%E7%95%8C%E8%BF%B7%E4%BA%BA%E7%9C%BC.png"
-        ],
-        "a": [
-            "与行星相会",
-            "决心如汗珠般闪耀",
-            "故事的下一页"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
         "title": "「铭心之萃」角色活动跃迁",
         "type": "角色",
         "version": "4.0下半",
@@ -973,11 +969,7 @@
             "https://patchwiki.biligame.com/images/sr/thumb/0/0d/3wrmrv02fzul9srx9ft5r4ytbzh02ip.png/45px-%E4%B9%B1%E7%A0%B4.png",
             "https://patchwiki.biligame.com/images/sr/thumb/9/90/jf5yte1ote51iepifi8i75wifww5ybe.png/45px-%E8%8A%B1%E7%81%AB.png"
         ],
-        "a": [
-            "佩拉",
-            "寒鸦",
-            "青雀"
-        ],
+        "a": [],
         "img_path": ""
     },
     {
@@ -996,11 +988,71 @@
             "https://patchwiki.biligame.com/images/sr/thumb/2/2c/axmdvkiw05p8dsdlg4s0kvn5tjbkva8.png/45px-%E5%BF%8D%E6%B3%95%E5%B8%96%E2%80%A2%E7%BC%AD%E4%B9%B1%E7%A0%B4%E9%AD%94.png",
             "https://patchwiki.biligame.com/images/sr/thumb/4/40/cjkwkkdlpbyfu5rh292fgc5dl8c09wj.png/45px-%E6%B8%B8%E6%88%8F%E5%B0%98%E5%AF%B0.png"
         ],
-        "a": [
-            "与行星相会",
-            "决心如汗珠般闪耀",
-            "故事的下一页"
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「狂欢企划」角色活动跃迁",
+        "type": "角色",
+        "version": "4.0下半",
+        "timer": "2026/03/03 12:00 ~ 2026/03/24 15:00",
+        "s": "火花",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/1/1d/guxpvan8rcg0hoy9rv9upi4kw60kd8z.png/45px-%E7%81%AB%E8%8A%B1.png"
         ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「流光定影」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.0下半",
+        "timer": "2026/03/03 12:00 ~ 2026/03/24 15:00",
+        "s": "花花世界迷人眼",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/f/f3/cgd7w378smjzdhfvjgrrgzctwj64zur.png/45px-%E8%8A%B1%E8%8A%B1%E4%B8%96%E7%95%8C%E8%BF%B7%E4%BA%BA%E7%9C%BC.png"
+        ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「铭心之萃」角色活动跃迁",
+        "type": "角色",
+        "version": "4.0上半",
+        "timer": "4.0版本更新后 ~ 2026/03/03 11:59",
+        "s": [
+            "长夜月",
+            "海瑟音",
+            "黑天鹅"
+        ],
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/6/6c/qa8t3g4e1iyx0k8mc6gj6nmblljhgoj.png/45px-%E9%95%BF%E5%A4%9C%E6%9C%88.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/5/54/mukowg0x3h5ctho5ds5mmby4msrrhhf.png/45px-%E6%B5%B7%E7%91%9F%E9%9F%B3.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/b/b8/qrev74l35vj8n7kwpcpr8ud9b41ni1a.png/45px-%E9%BB%91%E5%A4%A9%E9%B9%85.png"
+        ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「真意之汇」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.0上半",
+        "timer": "4.0版本更新后 ~ 2026/03/03 11:59",
+        "s": [
+            "致长夜的星光",
+            "海洋为何而歌",
+            "重塑时光之忆"
+        ],
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/0/05/4xatse14l9zqx8778ne2fakwn9n58kf.png/45px-%E8%87%B4%E9%95%BF%E5%A4%9C%E7%9A%84%E6%98%9F%E5%85%89.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/0/0b/ij2ybk71rf7huf2s2sb6hg4qtlaz3rd.png/45px-%E6%B5%B7%E6%B4%8B%E4%B8%BA%E4%BD%95%E8%80%8C%E6%AD%8C.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/6/60/1dqan418sbv4dtlcusymmi1rmtzgjrl.png/45px-%E9%87%8D%E5%A1%91%E6%97%B6%E5%85%89%E4%B9%8B%E5%BF%86.png"
+        ],
+        "a": [],
         "img_path": ""
     },
     {
@@ -1029,52 +1081,6 @@
         "s": "当她决定看见",
         "s_imgs": [
             "https://patchwiki.biligame.com/images/sr/thumb/1/14/n0ysea89xw6wdsu4utz3tuj8wumfjmx.png/45px-%E5%BD%93%E5%A5%B9%E5%86%B3%E5%AE%9A%E7%9C%8B%E8%A7%81.png"
-        ],
-        "a": [
-            "与行星相会",
-            "决心如汗珠般闪耀",
-            "故事的下一页"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「铭心之萃」角色活动跃迁",
-        "type": "角色",
-        "version": "4.0上半",
-        "timer": "4.0版本更新后 ~ 2026/03/03 11:59",
-        "s": [
-            "长夜月",
-            "海瑟音",
-            "黑天鹅"
-        ],
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/6/6c/qa8t3g4e1iyx0k8mc6gj6nmblljhgoj.png/45px-%E9%95%BF%E5%A4%9C%E6%9C%88.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/5/54/mukowg0x3h5ctho5ds5mmby4msrrhhf.png/45px-%E6%B5%B7%E7%91%9F%E9%9F%B3.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/b/b8/qrev74l35vj8n7kwpcpr8ud9b41ni1a.png/45px-%E9%BB%91%E5%A4%A9%E9%B9%85.png"
-        ],
-        "a": [
-            "佩拉",
-            "寒鸦",
-            "青雀"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「真意之汇」光锥活动跃迁",
-        "type": "武器",
-        "version": "4.0上半",
-        "timer": "4.0版本更新后 ~ 2026/03/03 11:59",
-        "s": [
-            "致长夜的星光",
-            "海洋为何而歌",
-            "重塑时光之忆"
-        ],
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/0/05/4xatse14l9zqx8778ne2fakwn9n58kf.png/45px-%E8%87%B4%E9%95%BF%E5%A4%9C%E7%9A%84%E6%98%9F%E5%85%89.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/0/0b/ij2ybk71rf7huf2s2sb6hg4qtlaz3rd.png/45px-%E6%B5%B7%E6%B4%8B%E4%B8%BA%E4%BD%95%E8%80%8C%E6%AD%8C.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/6/60/1dqan418sbv4dtlcusymmi1rmtzgjrl.png/45px-%E9%87%8D%E5%A1%91%E6%97%B6%E5%85%89%E4%B9%8B%E5%BF%86.png"
         ],
         "a": [
             "与行星相会",
@@ -1399,40 +1405,6 @@
     },
     {
         "img": "",
-        "title": "「八荒诛邪」角色活动跃迁",
-        "type": "角色",
-        "version": "3.6下半",
-        "timer": "2025/10/15 12:00 ~ 2025/11/04 15:00",
-        "s": "丹恒•腾荒",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/2/28/96lbtozg3f95jcjz3w3hrgmqdnq709k.png/45px-%E4%B8%B9%E6%81%92%E2%80%A2%E8%85%BE%E8%8D%92.png"
-        ],
-        "a": [
-            "素裳",
-            "寒鸦",
-            "希露瓦"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「流光定影」光锥活动跃迁",
-        "type": "武器",
-        "version": "3.6下半",
-        "timer": "2025/10/15 12:00 ~ 2025/11/04 15:00",
-        "s": "纵然山河万程",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/f/f7/m6y2w1lm19sm5qfmhpa50u5gpgx2mpo.png/45px-%E7%BA%B5%E7%84%B6%E5%B1%B1%E6%B2%B3%E4%B8%87%E7%A8%8B.png"
-        ],
-        "a": [
-            "朗道的选择",
-            "唯有沉默",
-            "此时恰好"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
         "title": "「胚中万物」角色活动跃迁",
         "type": "角色",
         "version": "3.6下半",
@@ -1467,18 +1439,18 @@
     },
     {
         "img": "",
-        "title": "「无我所忆」角色活动跃迁",
+        "title": "「八荒诛邪」角色活动跃迁",
         "type": "角色",
-        "version": "3.6上半",
-        "timer": "3.6版本更新后 ~ 2025/10/15 11:59",
-        "s": "长夜月",
+        "version": "3.6下半",
+        "timer": "2025/10/15 12:00 ~ 2025/11/04 15:00",
+        "s": "丹恒•腾荒",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/6/6c/qa8t3g4e1iyx0k8mc6gj6nmblljhgoj.png/45px-%E9%95%BF%E5%A4%9C%E6%9C%88.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/2/28/96lbtozg3f95jcjz3w3hrgmqdnq709k.png/45px-%E4%B8%B9%E6%81%92%E2%80%A2%E8%85%BE%E8%8D%92.png"
         ],
         "a": [
-            "米沙",
-            "桂乃芬",
-            "雪衣"
+            "素裳",
+            "寒鸦",
+            "希露瓦"
         ],
         "img_path": ""
     },
@@ -1486,16 +1458,16 @@
         "img": "",
         "title": "「流光定影」光锥活动跃迁",
         "type": "武器",
-        "version": "3.6上半",
-        "timer": "3.6版本更新后 ~ 2025/10/15 11:59",
-        "s": "致长夜的星光",
+        "version": "3.6下半",
+        "timer": "2025/10/15 12:00 ~ 2025/11/04 15:00",
+        "s": "纵然山河万程",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/0/05/4xatse14l9zqx8778ne2fakwn9n58kf.png/45px-%E8%87%B4%E9%95%BF%E5%A4%9C%E7%9A%84%E6%98%9F%E5%85%89.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/f/f7/m6y2w1lm19sm5qfmhpa50u5gpgx2mpo.png/45px-%E7%BA%B5%E7%84%B6%E5%B1%B1%E6%B2%B3%E4%B8%87%E7%A8%8B.png"
         ],
         "a": [
-            "梦的蒙太奇",
-            "谐乐静默之后",
-            "舞！舞！舞！"
+            "朗道的选择",
+            "唯有沉默",
+            "此时恰好"
         ],
         "img_path": ""
     },
@@ -1535,18 +1507,18 @@
     },
     {
         "img": "",
-        "title": "「弄潮铁血」角色活动跃迁",
+        "title": "「无我所忆」角色活动跃迁",
         "type": "角色",
-        "version": "3.5下半",
-        "timer": "2025/09/02 12:00 ~ 2025/09/23 15:00",
-        "s": "刻律德菈",
+        "version": "3.6上半",
+        "timer": "3.6版本更新后 ~ 2025/10/15 11:59",
+        "s": "长夜月",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/c/ca/n4rihkvayctcshy7x77eyvyaahuohwq.png/45px-%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/6/6c/qa8t3g4e1iyx0k8mc6gj6nmblljhgoj.png/45px-%E9%95%BF%E5%A4%9C%E6%9C%88.png"
         ],
         "a": [
-            "桑博",
-            "青雀",
-            "丹恒"
+            "米沙",
+            "桂乃芬",
+            "雪衣"
         ],
         "img_path": ""
     },
@@ -1554,16 +1526,16 @@
         "img": "",
         "title": "「流光定影」光锥活动跃迁",
         "type": "武器",
-        "version": "3.5下半",
-        "timer": "2025/09/02 12:00 ~ 2025/09/23 15:00",
-        "s": "金血铭刻的时代",
+        "version": "3.6上半",
+        "timer": "3.6版本更新后 ~ 2025/10/15 11:59",
+        "s": "致长夜的星光",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/8/8a/qo2qaon6v5ard8o3fp1a31id7u91nzb.png/45px-%E9%87%91%E8%A1%80%E9%93%AD%E5%88%BB%E7%9A%84%E6%97%B6%E4%BB%A3.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/0/05/4xatse14l9zqx8778ne2fakwn9n58kf.png/45px-%E8%87%B4%E9%95%BF%E5%A4%9C%E7%9A%84%E6%98%9F%E5%85%89.png"
         ],
         "a": [
-            "「我」的诞生",
-            "论剑",
-            "晚安与睡颜"
+            "梦的蒙太奇",
+            "谐乐静默之后",
+            "舞！舞！舞！"
         ],
         "img_path": ""
     },
@@ -1603,18 +1575,18 @@
     },
     {
         "img": "",
-        "title": "「绀碧绝音」角色活动跃迁",
+        "title": "「弄潮铁血」角色活动跃迁",
         "type": "角色",
-        "version": "3.5上半",
-        "timer": "3.5版本更新后 ~ 2025/09/02 11:59",
-        "s": "海瑟音",
+        "version": "3.5下半",
+        "timer": "2025/09/02 12:00 ~ 2025/09/23 15:00",
+        "s": "刻律德菈",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/5/54/mukowg0x3h5ctho5ds5mmby4msrrhhf.png/45px-%E6%B5%B7%E7%91%9F%E9%9F%B3.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/c/ca/n4rihkvayctcshy7x77eyvyaahuohwq.png/45px-%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88.png"
         ],
         "a": [
-            "艾丝妲",
-            "阿兰",
-            "虎克"
+            "桑博",
+            "青雀",
+            "丹恒"
         ],
         "img_path": ""
     },
@@ -1622,16 +1594,16 @@
         "img": "",
         "title": "「流光定影」光锥活动跃迁",
         "type": "武器",
-        "version": "3.5上半",
-        "timer": "3.5版本更新后 ~ 2025/09/02 11:59",
-        "s": "海洋为何而歌",
+        "version": "3.5下半",
+        "timer": "2025/09/02 12:00 ~ 2025/09/23 15:00",
+        "s": "金血铭刻的时代",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/0/0b/ij2ybk71rf7huf2s2sb6hg4qtlaz3rd.png/45px-%E6%B5%B7%E6%B4%8B%E4%B8%BA%E4%BD%95%E8%80%8C%E6%AD%8C.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/8/8a/qo2qaon6v5ard8o3fp1a31id7u91nzb.png/45px-%E9%87%91%E8%A1%80%E9%93%AD%E5%88%BB%E7%9A%84%E6%97%B6%E4%BB%A3.png"
         ],
         "a": [
-            "猎物的视线",
-            "芳华待灼",
-            "铭记于心的约定"
+            "「我」的诞生",
+            "论剑",
+            "晚安与睡颜"
         ],
         "img_path": ""
     },
@@ -1661,6 +1633,40 @@
         "s": "只需等待",
         "s_imgs": [
             "https://patchwiki.biligame.com/images/sr/thumb/e/e8/efjfno0uzcaf7mji1xs0pvbpvh3d3jl.png/45px-%E5%8F%AA%E9%9C%80%E7%AD%89%E5%BE%85.png"
+        ],
+        "a": [
+            "猎物的视线",
+            "芳华待灼",
+            "铭记于心的约定"
+        ],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「绀碧绝音」角色活动跃迁",
+        "type": "角色",
+        "version": "3.5上半",
+        "timer": "3.5版本更新后 ~ 2025/09/02 11:59",
+        "s": "海瑟音",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/5/54/mukowg0x3h5ctho5ds5mmby4msrrhhf.png/45px-%E6%B5%B7%E7%91%9F%E9%9F%B3.png"
+        ],
+        "a": [
+            "艾丝妲",
+            "阿兰",
+            "虎克"
+        ],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「流光定影」光锥活动跃迁",
+        "type": "武器",
+        "version": "3.5上半",
+        "timer": "3.5版本更新后 ~ 2025/09/02 11:59",
+        "s": "海洋为何而歌",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/0/0b/ij2ybk71rf7huf2s2sb6hg4qtlaz3rd.png/45px-%E6%B5%B7%E6%B4%8B%E4%B8%BA%E4%BD%95%E8%80%8C%E6%AD%8C.png"
         ],
         "a": [
             "猎物的视线",
@@ -1769,6 +1775,44 @@
     },
     {
         "img": "",
+        "title": "「铭心之萃」角色活动跃迁",
+        "type": "角色",
+        "version": "3.4上半",
+        "timer": "3.4版本更新后 ~ 2025/07/23 11:59",
+        "s": [
+            "缇宝",
+            "星期日",
+            "花火"
+        ],
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/1/16/s15opurtx1s67wf670orxm0ysqnr7nk.png/45px-%E7%BC%87%E5%AE%9D.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/8/8d/65lqy256fqzq7jiaznl1bys2ito0oez.png/45px-%E6%98%9F%E6%9C%9F%E6%97%A5.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/9/90/jf5yte1ote51iepifi8i75wifww5ybe.png/45px-%E8%8A%B1%E7%81%AB.png"
+        ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「真意之汇」光锥活动跃迁",
+        "type": "武器",
+        "version": "3.4上半",
+        "timer": "3.4版本更新后 ~ 2025/07/23 11:59",
+        "s": [
+            "如果时间是一朵花",
+            "回到大地的飞行",
+            "游戏尘寰"
+        ],
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/5/51/fj94fxdzp0nicnfsd5i0fagwq0vwslq.png/45px-%E5%A6%82%E6%9E%9C%E6%97%B6%E9%97%B4%E6%98%AF%E4%B8%80%E6%9C%B5%E8%8A%B1.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/6/6c/9u705gmkt4im18pajxkl8nspivu7x27.png/45px-%E5%9B%9E%E5%88%B0%E5%A4%A7%E5%9C%B0%E7%9A%84%E9%A3%9E%E8%A1%8C.png",
+            "https://patchwiki.biligame.com/images/sr/thumb/4/40/cjkwkkdlpbyfu5rh292fgc5dl8c09wj.png/45px-%E6%B8%B8%E6%88%8F%E5%B0%98%E5%AF%B0.png"
+        ],
+        "a": [],
+        "img_path": ""
+    },
+    {
+        "img": "",
         "title": "「永劫燔阳」角色活动跃迁",
         "type": "角色",
         "version": "3.4上半",
@@ -1798,86 +1842,6 @@
             "故事的下一页",
             "与行星相会",
             "在蓝天下"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「铭心之萃」角色活动跃迁",
-        "type": "角色",
-        "version": "3.4上半",
-        "timer": "3.4版本更新后 ~ 2025/07/23 11:59",
-        "s": [
-            "缇宝",
-            "星期日",
-            "花火"
-        ],
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/1/16/s15opurtx1s67wf670orxm0ysqnr7nk.png/45px-%E7%BC%87%E5%AE%9D.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/8/8d/65lqy256fqzq7jiaznl1bys2ito0oez.png/45px-%E6%98%9F%E6%9C%9F%E6%97%A5.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/9/90/jf5yte1ote51iepifi8i75wifww5ybe.png/45px-%E8%8A%B1%E7%81%AB.png"
-        ],
-        "a": [
-            "停云",
-            "三月七•存护",
-            "驭空"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「真意之汇」光锥活动跃迁",
-        "type": "武器",
-        "version": "3.4上半",
-        "timer": "3.4版本更新后 ~ 2025/07/23 11:59",
-        "s": [
-            "如果时间是一朵花",
-            "回到大地的飞行",
-            "游戏尘寰"
-        ],
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/5/51/fj94fxdzp0nicnfsd5i0fagwq0vwslq.png/45px-%E5%A6%82%E6%9E%9C%E6%97%B6%E9%97%B4%E6%98%AF%E4%B8%80%E6%9C%B5%E8%8A%B1.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/6/6c/9u705gmkt4im18pajxkl8nspivu7x27.png/45px-%E5%9B%9E%E5%88%B0%E5%A4%A7%E5%9C%B0%E7%9A%84%E9%A3%9E%E8%A1%8C.png",
-            "https://patchwiki.biligame.com/images/sr/thumb/4/40/cjkwkkdlpbyfu5rh292fgc5dl8c09wj.png/45px-%E6%B8%B8%E6%88%8F%E5%B0%98%E5%AF%B0.png"
-        ],
-        "a": [
-            "故事的下一页",
-            "与行星相会",
-            "在蓝天下"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「捷足盗天」角色活动跃迁",
-        "type": "角色",
-        "version": "3.3下半",
-        "timer": "2025/06/11 12:00 ~ 2025/07/01 15:00",
-        "s": "赛飞儿",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/e/e2/2b5rj10j02j58py04b3c4eegkmphntz.png/45px-%E8%B5%9B%E9%A3%9E%E5%84%BF.png"
-        ],
-        "a": [
-            "青雀",
-            "雪衣",
-            "素裳"
-        ],
-        "img_path": ""
-    },
-    {
-        "img": "",
-        "title": "「流光定影」光锥活动跃迁",
-        "type": "武器",
-        "version": "3.3下半",
-        "timer": "2025/06/11 12:00 ~ 2025/07/01 15:00",
-        "s": "谎言在风中飘扬",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/9/9a/ctt4qwt0buo5h3fglgsup7mw7girw82.png/45px-%E8%B0%8E%E8%A8%80%E5%9C%A8%E9%A3%8E%E4%B8%AD%E9%A3%98%E6%89%AC.png"
-        ],
-        "a": [
-            "天才们的问候",
-            "猎物的视线",
-            "同一种心情"
         ],
         "img_path": ""
     },
@@ -1917,18 +1881,18 @@
     },
     {
         "img": "",
-        "title": "「虹隽晨昏」角色活动跃迁",
+        "title": "「捷足盗天」角色活动跃迁",
         "type": "角色",
-        "version": "3.3上半",
-        "timer": "3.3版本更新后 ~ 2025/06/11 11:59",
-        "s": "风堇",
+        "version": "3.3下半",
+        "timer": "2025/06/11 12:00 ~ 2025/07/01 15:00",
+        "s": "赛飞儿",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/f/fe/btad3oegk6v46b3xswvvtl370ib8zbm.png/45px-%E9%A3%8E%E5%A0%87.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/e/e2/2b5rj10j02j58py04b3c4eegkmphntz.png/45px-%E8%B5%9B%E9%A3%9E%E5%84%BF.png"
         ],
         "a": [
-            "米沙",
-            "希露瓦",
-            "娜塔莎"
+            "青雀",
+            "雪衣",
+            "素裳"
         ],
         "img_path": ""
     },
@@ -1936,16 +1900,16 @@
         "img": "",
         "title": "「流光定影」光锥活动跃迁",
         "type": "武器",
-        "version": "3.3上半",
-        "timer": "3.3版本更新后 ~ 2025/06/11 11:59",
-        "s": "愿虹光永驻天空",
+        "version": "3.3下半",
+        "timer": "2025/06/11 12:00 ~ 2025/07/01 15:00",
+        "s": "谎言在风中飘扬",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/c/c2/3ntgy78x59gaxaaerxxm4ud0t179dxu.png/45px-%E6%84%BF%E8%99%B9%E5%85%89%E6%B0%B8%E9%A9%BB%E5%A4%A9%E7%A9%BA.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/9/9a/ctt4qwt0buo5h3fglgsup7mw7girw82.png/45px-%E8%B0%8E%E8%A8%80%E5%9C%A8%E9%A3%8E%E4%B8%AD%E9%A3%98%E6%89%AC.png"
         ],
         "a": [
-            "别让世界静下来",
-            "黑夜如影随行",
-            "余生的第一天"
+            "天才们的问候",
+            "猎物的视线",
+            "同一种心情"
         ],
         "img_path": ""
     },
@@ -1985,18 +1949,18 @@
     },
     {
         "img": "",
-        "title": "「胚中万物」角色活动跃迁",
+        "title": "「虹隽晨昏」角色活动跃迁",
         "type": "角色",
-        "version": "3.2下半",
-        "timer": "2025/04/30 12:00 ~ 2025/05/20 15:00",
-        "s": "那刻夏",
+        "version": "3.3上半",
+        "timer": "3.3版本更新后 ~ 2025/06/11 11:59",
+        "s": "风堇",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/c/c7/f3udn1bfun9og7a2h8nkabbom5kh53b.png/45px-%E9%82%A3%E5%88%BB%E5%A4%8F.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/f/fe/btad3oegk6v46b3xswvvtl370ib8zbm.png/45px-%E9%A3%8E%E5%A0%87.png"
         ],
         "a": [
-            "丹恒",
+            "米沙",
             "希露瓦",
-            "貊泽"
+            "娜塔莎"
         ],
         "img_path": ""
     },
@@ -2004,16 +1968,16 @@
         "img": "",
         "title": "「流光定影」光锥活动跃迁",
         "type": "武器",
-        "version": "3.2下半",
-        "timer": "2025/04/30 12:00 ~ 2025/05/20 15:00",
-        "s": "生命当付之一炬",
+        "version": "3.3上半",
+        "timer": "3.3版本更新后 ~ 2025/06/11 11:59",
+        "s": "愿虹光永驻天空",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/f/f3/loqu6wivhy1hsvz57b5j6a2rsd4nz3w.png/45px-%E7%94%9F%E5%91%BD%E5%BD%93%E4%BB%98%E4%B9%8B%E4%B8%80%E7%82%AC.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/c/c2/3ntgy78x59gaxaaerxxm4ud0t179dxu.png/45px-%E6%84%BF%E8%99%B9%E5%85%89%E6%B0%B8%E9%A9%BB%E5%A4%A9%E7%A9%BA.png"
         ],
         "a": [
-            "宇宙市场趋势",
-            "谐乐静默之后",
-            "鼹鼠党欢迎你"
+            "别让世界静下来",
+            "黑夜如影随行",
+            "余生的第一天"
         ],
         "img_path": ""
     },
@@ -2053,18 +2017,18 @@
     },
     {
         "img": "",
-        "title": "「冥途生花」角色活动跃迁",
+        "title": "「胚中万物」角色活动跃迁",
         "type": "角色",
-        "version": "3.2上半",
-        "timer": "3.2版本更新后 ~ 2025/04/30 11:59",
-        "s": "遐蝶",
+        "version": "3.2下半",
+        "timer": "2025/04/30 12:00 ~ 2025/05/20 15:00",
+        "s": "那刻夏",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/8/81/johi69tjqhfyngs4cfkfsu2w8bomyiy.png/45px-%E9%81%90%E8%9D%B6.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/c/c7/f3udn1bfun9og7a2h8nkabbom5kh53b.png/45px-%E9%82%A3%E5%88%BB%E5%A4%8F.png"
         ],
         "a": [
-            "佩拉",
-            "加拉赫",
-            "玲可"
+            "丹恒",
+            "希露瓦",
+            "貊泽"
         ],
         "img_path": ""
     },
@@ -2072,16 +2036,16 @@
         "img": "",
         "title": "「流光定影」光锥活动跃迁",
         "type": "武器",
-        "version": "3.2上半",
-        "timer": "3.2版本更新后 ~ 2025/04/30 11:59",
-        "s": "让告别，更美一些",
+        "version": "3.2下半",
+        "timer": "2025/04/30 12:00 ~ 2025/05/20 15:00",
+        "s": "生命当付之一炬",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/3/3e/9rr2he9qn24t42twe0ij29w46rakykt.png/45px-%E8%AE%A9%E5%91%8A%E5%88%AB%EF%BC%8C%E6%9B%B4%E7%BE%8E%E4%B8%80%E4%BA%9B.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/f/f3/loqu6wivhy1hsvz57b5j6a2rsd4nz3w.png/45px-%E7%94%9F%E5%91%BD%E5%BD%93%E4%BB%98%E4%B9%8B%E4%B8%80%E7%82%AC.png"
         ],
         "a": [
-            "晚安与睡颜",
-            "一场术后对话",
-            "无边曼舞"
+            "宇宙市场趋势",
+            "谐乐静默之后",
+            "鼹鼠党欢迎你"
         ],
         "img_path": ""
     },
@@ -2132,38 +2096,38 @@
         "img_path": ""
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/1/12/t3ykkm61d5t9wrtuku43us358o1jo8v.png",
-        "title": "「血炬狮心」034-1期角色活动跃迁",
+        "img": "",
+        "title": "「冥途生花」角色活动跃迁",
         "type": "角色",
-        "version": "3.1下半",
-        "timer": "2025/03/19 12:00 ~ 2025/04/08 15:00",
-        "s": "万敌",
+        "version": "3.2上半",
+        "timer": "3.2版本更新后 ~ 2025/04/30 11:59",
+        "s": "遐蝶",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/d/d9/0dyo0uk3edcfpjbz82qbwep032ge0m4.png/45px-%E4%B8%87%E6%95%8C.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/8/81/johi69tjqhfyngs4cfkfsu2w8bomyiy.png/45px-%E9%81%90%E8%9D%B6.png"
         ],
         "a": [
-            "阿兰",
-            "雪衣",
-            "娜塔莎"
+            "佩拉",
+            "加拉赫",
+            "玲可"
         ],
-        "img_path": "img/sr/history/「血炬狮心」034-1期角色活动跃迁.png"
+        "img_path": ""
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/d/de/m9g3j0fc4hng6s9fzjfqsl668gk0p3p.png",
-        "title": "「流光定影」034-1期光锥活动跃迁",
+        "img": "",
+        "title": "「流光定影」光锥活动跃迁",
         "type": "武器",
-        "version": "3.1下半",
-        "timer": "2025/03/19 12:00 ~ 2025/04/08 15:00",
-        "s": "血火啊，燃烧前路",
+        "version": "3.2上半",
+        "timer": "3.2版本更新后 ~ 2025/04/30 11:59",
+        "s": "让告别，更美一些",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/9/91/64huga50u99yuma4mur1ha97y0bmqye.png/45px-%E8%A1%80%E7%81%AB%E5%95%8A%EF%BC%8C%E7%87%83%E7%83%A7%E5%89%8D%E8%B7%AF.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/3/3e/9rr2he9qn24t42twe0ij29w46rakykt.png/45px-%E8%AE%A9%E5%91%8A%E5%88%AB%EF%BC%8C%E6%9B%B4%E7%BE%8E%E4%B8%80%E4%BA%9B.png"
         ],
         "a": [
-            "此时恰好",
-            "秘密誓心",
-            "记忆中的模样"
+            "晚安与睡颜",
+            "一场术后对话",
+            "无边曼舞"
         ],
-        "img_path": "img/sr/history/「流光定影」034-1期光锥活动跃迁.png"
+        "img_path": ""
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/b/b3/4vgh37y6rbhkltcnxakkravpwy1a0ql.png",
@@ -2200,38 +2164,38 @@
         "img_path": "img/sr/history/「溯回忆象」034-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/a/ad/isgc3p4tjtzkpl1ur741l2gye88t0nb.png",
-        "title": "「径复原初」033-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/1/12/t3ykkm61d5t9wrtuku43us358o1jo8v.png",
+        "title": "「血炬狮心」034-1期角色活动跃迁",
         "type": "角色",
-        "version": "3.1上半",
-        "timer": "3.1版本更新后 ~ 2025/03/19 11:59",
-        "s": "缇宝",
+        "version": "3.1下半",
+        "timer": "2025/03/19 12:00 ~ 2025/04/08 15:00",
+        "s": "万敌",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/1/16/s15opurtx1s67wf670orxm0ysqnr7nk.png/45px-%E7%BC%87%E5%AE%9D.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/d/d9/0dyo0uk3edcfpjbz82qbwep032ge0m4.png/45px-%E4%B8%87%E6%95%8C.png"
         ],
         "a": [
-            "玲可",
-            "虎克",
-            "桂乃芬"
+            "阿兰",
+            "雪衣",
+            "娜塔莎"
         ],
-        "img_path": "img/sr/history/「径复原初」033-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「血炬狮心」034-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/2/20/6twkyp4n3zwz6qqg5mrw12wsbndotmp.png",
-        "title": "「流光定影」033-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/d/de/m9g3j0fc4hng6s9fzjfqsl668gk0p3p.png",
+        "title": "「流光定影」034-1期光锥活动跃迁",
         "type": "武器",
-        "version": "3.1上半",
-        "timer": "3.1版本更新后 ~ 2025/03/19 11:59",
-        "s": "如果时间是一朵花",
+        "version": "3.1下半",
+        "timer": "2025/03/19 12:00 ~ 2025/04/08 15:00",
+        "s": "血火啊，燃烧前路",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/5/51/fj94fxdzp0nicnfsd5i0fagwq0vwslq.png/45px-%E5%A6%82%E6%9E%9C%E6%97%B6%E9%97%B4%E6%98%AF%E4%B8%80%E6%9C%B5%E8%8A%B1.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/9/91/64huga50u99yuma4mur1ha97y0bmqye.png/45px-%E8%A1%80%E7%81%AB%E5%95%8A%EF%BC%8C%E7%87%83%E7%83%A7%E5%89%8D%E8%B7%AF.png"
         ],
         "a": [
-            "与行星相会",
-            "一场术后对话",
-            "宇宙市场趋势"
+            "此时恰好",
+            "秘密誓心",
+            "记忆中的模样"
         ],
-        "img_path": "img/sr/history/「流光定影」033-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」034-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/9/98/frxqaqq1s7ae72qrzrr604aj6iimdph.png",
@@ -2268,38 +2232,38 @@
         "img_path": "img/sr/history/「溯回忆象」033-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/8/83/2zlhqxh95lxcafdvnyv78wixrgvuyqn.png",
-        "title": "「裁酌天命」032-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/a/ad/isgc3p4tjtzkpl1ur741l2gye88t0nb.png",
+        "title": "「径复原初」033-1期角色活动跃迁",
         "type": "角色",
-        "version": "3.0下半",
-        "timer": "2025/02/05 12:00 ~ 2025/02/25 15:00",
-        "s": "阿格莱雅",
+        "version": "3.1上半",
+        "timer": "3.1版本更新后 ~ 2025/03/19 11:59",
+        "s": "缇宝",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/b/b3/js5tt9qxs66y1o04vi921zmgsrt54le.png/45px-%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/1/16/s15opurtx1s67wf670orxm0ysqnr7nk.png/45px-%E7%BC%87%E5%AE%9D.png"
         ],
         "a": [
-            "停云",
-            "寒鸦",
-            "素裳"
+            "玲可",
+            "虎克",
+            "桂乃芬"
         ],
-        "img_path": "img/sr/history/「裁酌天命」032-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「径复原初」033-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/6/64/a3uckxc6y6r1kq1zdbiiwsg9es5hzxq.png",
-        "title": "「流光定影」032-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/2/20/6twkyp4n3zwz6qqg5mrw12wsbndotmp.png",
+        "title": "「流光定影」033-1期光锥活动跃迁",
         "type": "武器",
-        "version": "3.0下半",
-        "timer": "2025/02/05 12:00 ~ 2025/02/25 15:00",
-        "s": "将光阴织成黄金",
+        "version": "3.1上半",
+        "timer": "3.1版本更新后 ~ 2025/03/19 11:59",
+        "s": "如果时间是一朵花",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/f/ff/6hiv3esq6merfws803g9uqkvh288d0c.png/45px-%E5%B0%86%E5%85%89%E9%98%B4%E7%BB%87%E6%88%90%E9%BB%84%E9%87%91.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/5/51/fj94fxdzp0nicnfsd5i0fagwq0vwslq.png/45px-%E5%A6%82%E6%9E%9C%E6%97%B6%E9%97%B4%E6%98%AF%E4%B8%80%E6%9C%B5%E8%8A%B1.png"
         ],
         "a": [
-            "天才们的问候",
-            "点个关注吧！",
-            "舞！舞！舞！"
+            "与行星相会",
+            "一场术后对话",
+            "宇宙市场趋势"
         ],
-        "img_path": "img/sr/history/「流光定影」032-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」033-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/1/1d/424b0ajam5gj21i9hh8xg9jotjc3vnt.png",
@@ -2348,38 +2312,38 @@
         "img_path": "img/sr/history/「真意之汇」032-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/2/27/j9de2tvbtmyekvjt8ro3mjojc9io7a5.png",
-        "title": "「视界来信」031-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/8/83/2zlhqxh95lxcafdvnyv78wixrgvuyqn.png",
+        "title": "「裁酌天命」032-1期角色活动跃迁",
         "type": "角色",
-        "version": "3.0上半",
-        "timer": "3.0版本更新后 ~ 2025/02/05 11:59",
-        "s": "大黑塔",
+        "version": "3.0下半",
+        "timer": "2025/02/05 12:00 ~ 2025/02/25 15:00",
+        "s": "阿格莱雅",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/0/0f/k7y0cams5glai70zx3zq20dy4nvzcbp.png/45px-%E5%A4%A7%E9%BB%91%E5%A1%94.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/b/b3/js5tt9qxs66y1o04vi921zmgsrt54le.png/45px-%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85.png"
         ],
         "a": [
-            "娜塔莎",
-            "艾丝妲",
-            "貊泽"
+            "停云",
+            "寒鸦",
+            "素裳"
         ],
-        "img_path": "img/sr/history/「视界来信」031-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「裁酌天命」032-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/3/35/nyfc1zyncanlqml1wztssfofpj21dtx.png",
-        "title": "「流光定影」031-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/6/64/a3uckxc6y6r1kq1zdbiiwsg9es5hzxq.png",
+        "title": "「流光定影」032-1期光锥活动跃迁",
         "type": "武器",
-        "version": "3.0上半",
-        "timer": "3.0版本更新后 ~ 2025/02/05 11:59",
-        "s": "向着不可追问处",
+        "version": "3.0下半",
+        "timer": "2025/02/05 12:00 ~ 2025/02/25 15:00",
+        "s": "将光阴织成黄金",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/0/04/mm29v1nfj90ddbr9y3vbvcol4kn992m.png/45px-%E5%90%91%E7%9D%80%E4%B8%8D%E5%8F%AF%E8%BF%BD%E9%97%AE%E5%A4%84.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/f/ff/6hiv3esq6merfws803g9uqkvh288d0c.png/45px-%E5%B0%86%E5%85%89%E9%98%B4%E7%BB%87%E6%88%90%E9%BB%84%E9%87%91.png"
         ],
         "a": [
-            "唯有沉默",
-            "朗道的选择",
-            "天才们的休憩"
+            "天才们的问候",
+            "点个关注吧！",
+            "舞！舞！舞！"
         ],
-        "img_path": "img/sr/history/「流光定影」031-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」032-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/6/65/b9jp3efibafjyntthtr4ywkfze2f0h0.png",
@@ -2428,38 +2392,38 @@
         "img_path": "img/sr/history/「真意之汇」031-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/d/da/ek42vy1z2t8euqrsa825gezs44h8sqi.png/900px-%E8%B7%83%E8%BF%81030-1%E6%9C%9F.png.jpeg",
-        "title": "「归路迢迢」030-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/2/27/j9de2tvbtmyekvjt8ro3mjojc9io7a5.png",
+        "title": "「视界来信」031-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.7下半",
-        "timer": "2024/12/25 12:00 ~ 2025/01/14 15:00",
-        "s": "忘归人",
+        "version": "3.0上半",
+        "timer": "3.0版本更新后 ~ 2025/02/05 11:59",
+        "s": "大黑塔",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/b/b7/knwf151e2owlehhkauisj3wlcpqg4gh.png/45px-%E5%BF%98%E5%BD%92%E4%BA%BA.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/0/0f/k7y0cams5glai70zx3zq20dy4nvzcbp.png/45px-%E5%A4%A7%E9%BB%91%E5%A1%94.png"
         ],
         "a": [
-            "加拉赫",
-            "驭空",
-            "米沙"
+            "娜塔莎",
+            "艾丝妲",
+            "貊泽"
         ],
-        "img_path": "img/sr/history/「归路迢迢」030-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「视界来信」031-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/4/4d/oy25ual7ttaf8x7yp7o17ajwezcv5jq.png/900px-%E8%B7%83%E8%BF%81030-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」030-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/3/35/nyfc1zyncanlqml1wztssfofpj21dtx.png",
+        "title": "「流光定影」031-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.7下半",
-        "timer": "2024/12/25 12:00 ~ 2025/01/14 15:00",
-        "s": "长路终有归途",
+        "version": "3.0上半",
+        "timer": "3.0版本更新后 ~ 2025/02/05 11:59",
+        "s": "向着不可追问处",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/5/57/mw0hy38ydplne1x41r6kzyyz5watd2s.png/45px-%E9%95%BF%E8%B7%AF%E7%BB%88%E6%9C%89%E5%BD%92%E9%80%94.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/0/04/mm29v1nfj90ddbr9y3vbvcol4kn992m.png/45px-%E5%90%91%E7%9D%80%E4%B8%8D%E5%8F%AF%E8%BF%BD%E9%97%AE%E5%A4%84.png"
         ],
         "a": [
-            "铭记于心的约定",
-            "决心如汗珠般闪耀",
-            "两个人的演唱会"
+            "唯有沉默",
+            "朗道的选择",
+            "天才们的休憩"
         ],
-        "img_path": "img/sr/history/「流光定影」030-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」031-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/0/05/hi5ou2n01n76ap4l5obpwav2pz1qyeg.png/900px-%E8%B7%83%E8%BF%81030-2%E6%9C%9F.png.jpeg",
@@ -2496,38 +2460,38 @@
         "img_path": "img/sr/history/「溯回忆象」030-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/7/7a/awcyo0hxoc0x03ve3udqqsv90kr0oai.png/900px-%E8%B7%83%E8%BF%81029-1%E6%9C%9F.png.jpeg",
-        "title": "「向星举目」029-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/d/da/ek42vy1z2t8euqrsa825gezs44h8sqi.png/900px-%E8%B7%83%E8%BF%81030-1%E6%9C%9F.png.jpeg",
+        "title": "「归路迢迢」030-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.7上半",
-        "timer": "2.7版本更新后 ~ 2024/12/25 11:59",
-        "s": "星期日",
+        "version": "2.7下半",
+        "timer": "2024/12/25 12:00 ~ 2025/01/14 15:00",
+        "s": "忘归人",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/8/8d/65lqy256fqzq7jiaznl1bys2ito0oez.png/45px-%E6%98%9F%E6%9C%9F%E6%97%A5.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/b/b7/knwf151e2owlehhkauisj3wlcpqg4gh.png/45px-%E5%BF%98%E5%BD%92%E4%BA%BA.png"
         ],
         "a": [
-            "青雀",
-            "阿兰",
-            "停云"
+            "加拉赫",
+            "驭空",
+            "米沙"
         ],
-        "img_path": "img/sr/history/「向星举目」029-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「归路迢迢」030-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/b/b2/ghhgnff4b1p36osbcgru4v9o8otk1xy.png/900px-%E8%B7%83%E8%BF%81029-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」029-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/4/4d/oy25ual7ttaf8x7yp7o17ajwezcv5jq.png/900px-%E8%B7%83%E8%BF%81030-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」030-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.7上半",
-        "timer": "2.7版本更新后 ~ 2024/12/25 11:59",
-        "s": "回到大地的飞行",
+        "version": "2.7下半",
+        "timer": "2024/12/25 12:00 ~ 2025/01/14 15:00",
+        "s": "长路终有归途",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/6/6c/9u705gmkt4im18pajxkl8nspivu7x27.png/45px-%E5%9B%9E%E5%88%B0%E5%A4%A7%E5%9C%B0%E7%9A%84%E9%A3%9E%E8%A1%8C.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/5/57/mw0hy38ydplne1x41r6kzyyz5watd2s.png/45px-%E9%95%BF%E8%B7%AF%E7%BB%88%E6%9C%89%E5%BD%92%E9%80%94.png"
         ],
         "a": [
-            "芳华待灼",
-            "「我」的诞生",
-            "论剑"
+            "铭记于心的约定",
+            "决心如汗珠般闪耀",
+            "两个人的演唱会"
         ],
-        "img_path": "img/sr/history/「流光定影」029-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」030-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/d/d0/pq02pj3ogv7ajd9ihc3wf8fmxako78o.png/900px-%E8%B7%83%E8%BF%81029-2%E6%9C%9F.png.jpeg",
@@ -2562,6 +2526,40 @@
             "论剑"
         ],
         "img_path": "img/sr/history/「溯回忆象」029-2期光锥活动跃迁.png"
+    },
+    {
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/7/7a/awcyo0hxoc0x03ve3udqqsv90kr0oai.png/900px-%E8%B7%83%E8%BF%81029-1%E6%9C%9F.png.jpeg",
+        "title": "「向星举目」029-1期角色活动跃迁",
+        "type": "角色",
+        "version": "2.7上半",
+        "timer": "2.7版本更新后 ~ 2024/12/25 11:59",
+        "s": "星期日",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/8/8d/65lqy256fqzq7jiaznl1bys2ito0oez.png/45px-%E6%98%9F%E6%9C%9F%E6%97%A5.png"
+        ],
+        "a": [
+            "青雀",
+            "阿兰",
+            "停云"
+        ],
+        "img_path": "img/sr/history/「向星举目」029-1期角色活动跃迁.png"
+    },
+    {
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/b/b2/ghhgnff4b1p36osbcgru4v9o8otk1xy.png/900px-%E8%B7%83%E8%BF%81029-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」029-1期光锥活动跃迁",
+        "type": "武器",
+        "version": "2.7上半",
+        "timer": "2.7版本更新后 ~ 2024/12/25 11:59",
+        "s": "回到大地的飞行",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/6/6c/9u705gmkt4im18pajxkl8nspivu7x27.png/45px-%E5%9B%9E%E5%88%B0%E5%A4%A7%E5%9C%B0%E7%9A%84%E9%A3%9E%E8%A1%8C.png"
+        ],
+        "a": [
+            "芳华待灼",
+            "「我」的诞生",
+            "论剑"
+        ],
+        "img_path": "img/sr/history/「流光定影」029-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/d/dc/hs0qar2obngjljjjslrh91er88e04mp.png/900px-%E8%B7%83%E8%BF%81028-1%E6%9C%9F.png.jpeg",
@@ -2632,40 +2630,6 @@
         "img_path": "img/sr/history/「溯回忆象」028-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/1/14/kpkqy7zq71gqohfkbi95hi6v42chpgs.png/900px-%E8%B7%83%E8%BF%81027-1%E6%9C%9F.png.jpeg",
-        "title": "「忍视眈眈」027-1期角色活动跃迁",
-        "type": "角色",
-        "version": "2.6上半",
-        "timer": "2.6版本更新后 ~ 2024/11/13 11:59",
-        "s": "乱破",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/0/0d/3wrmrv02fzul9srx9ft5r4ytbzh02ip.png/45px-%E4%B9%B1%E7%A0%B4.png"
-        ],
-        "a": [
-            "玲可",
-            "雪衣",
-            "驭空"
-        ],
-        "img_path": "img/sr/history/「忍视眈眈」027-1期角色活动跃迁.png"
-    },
-    {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/1/12/lcgnlomyaaxv9xadmcf3fupa6u7wwn4.png/900px-%E8%B7%83%E8%BF%81027-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」027-1期光锥活动跃迁",
-        "type": "武器",
-        "version": "2.6上半",
-        "timer": "2.6版本更新后 ~ 2024/11/13 11:59",
-        "s": "忍法帖•缭乱破魔",
-        "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/2/2c/axmdvkiw05p8dsdlg4s0kvn5tjbkva8.png/45px-%E5%BF%8D%E6%B3%95%E5%B8%96%E2%80%A2%E7%BC%AD%E4%B9%B1%E7%A0%B4%E9%AD%94.png"
-        ],
-        "a": [
-            "梦的蒙太奇",
-            "谐乐静默之后",
-            "在蓝天下"
-        ],
-        "img_path": "img/sr/history/「流光定影」027-1期光锥活动跃迁.png"
-    },
-    {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/d/d5/o88xlcap8bz27pc5e0pauohmj3kpjht.png/900px-%E8%B7%83%E8%BF%81027-2%E6%9C%9F.png.jpeg",
         "title": "「濯世垂虹」027-2期角色活动跃迁",
         "type": "角色",
@@ -2700,38 +2664,38 @@
         "img_path": "img/sr/history/「溯回忆象」027-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/5/53/rj8e1fru8gg4ylaxfc0q8n4iw6oyywt.png/900px-%E8%B7%83%E8%BF%81026-1%E6%9C%9F.png.jpeg",
-        "title": "「卧香沉水」026-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/1/14/kpkqy7zq71gqohfkbi95hi6v42chpgs.png/900px-%E8%B7%83%E8%BF%81027-1%E6%9C%9F.png.jpeg",
+        "title": "「忍视眈眈」027-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.5下半",
-        "timer": "2024/10/02 12:00 ~ 2024/10/22 15:00",
-        "s": "灵砂",
+        "version": "2.6上半",
+        "timer": "2.6版本更新后 ~ 2024/11/13 11:59",
+        "s": "乱破",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/6/60/kwdehoxn9net3nsjwub5r16ix6ipofo.png/45px-%E7%81%B5%E7%A0%82.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/0/0d/3wrmrv02fzul9srx9ft5r4ytbzh02ip.png/45px-%E4%B9%B1%E7%A0%B4.png"
         ],
         "a": [
-            "米沙",
-            "娜塔莎",
-            "桂乃芬"
+            "玲可",
+            "雪衣",
+            "驭空"
         ],
-        "img_path": "img/sr/history/「卧香沉水」026-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「忍视眈眈」027-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/2/28/2ghspcrj4fbhvjnaoyjoz67zw0zecng.png/900px-%E8%B7%83%E8%BF%81026-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」026-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/1/12/lcgnlomyaaxv9xadmcf3fupa6u7wwn4.png/900px-%E8%B7%83%E8%BF%81027-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」027-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.5下半",
-        "timer": "2024/10/02 12:00 ~ 2024/10/22 15:00",
-        "s": "唯有香如故",
+        "version": "2.6上半",
+        "timer": "2.6版本更新后 ~ 2024/11/13 11:59",
+        "s": "忍法帖•缭乱破魔",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/8/85/bxpa26qskqqrzv0wjl8pupqxjhzdlg3.png/45px-%E5%94%AF%E6%9C%89%E9%A6%99%E5%A6%82%E6%95%85.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/2/2c/axmdvkiw05p8dsdlg4s0kvn5tjbkva8.png/45px-%E5%BF%8D%E6%B3%95%E5%B8%96%E2%80%A2%E7%BC%AD%E4%B9%B1%E7%A0%B4%E9%AD%94.png"
         ],
         "a": [
-            "黑夜如影随行",
-            "同一种心情",
-            "与行星相会"
+            "梦的蒙太奇",
+            "谐乐静默之后",
+            "在蓝天下"
         ],
-        "img_path": "img/sr/history/「流光定影」026-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」027-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/3/39/mwlg5z98523bvyn4c570gv6g0xepqpq.png/900px-%E8%B7%83%E8%BF%81026-2%E6%9C%9F.png.jpeg",
@@ -2768,38 +2732,38 @@
         "img_path": "img/sr/history/「溯回忆象」026-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/2/27/k4ahe5m2ydlaeq52h94tnr77rdkln48.png/900px-%E8%B7%83%E8%BF%81025-1%E6%9C%9F.png.jpeg",
-        "title": "「飙驭霆击」025-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/5/53/rj8e1fru8gg4ylaxfc0q8n4iw6oyywt.png/900px-%E8%B7%83%E8%BF%81026-1%E6%9C%9F.png.jpeg",
+        "title": "「卧香沉水」026-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.5上半",
-        "timer": "2.5版本更新后 ~ 2024/10/02 11:59",
-        "s": "飞霄",
+        "version": "2.5下半",
+        "timer": "2024/10/02 12:00 ~ 2024/10/22 15:00",
+        "s": "灵砂",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/d/df/iq1o5mvremm66200xe7a5klm5lb1vc4.png/45px-%E9%A3%9E%E9%9C%84.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/6/60/kwdehoxn9net3nsjwub5r16ix6ipofo.png/45px-%E7%81%B5%E7%A0%82.png"
         ],
         "a": [
-            "貊泽",
-            "艾丝妲",
-            "卢卡"
+            "米沙",
+            "娜塔莎",
+            "桂乃芬"
         ],
-        "img_path": "img/sr/history/「飙驭霆击」025-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「卧香沉水」026-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/5/5c/6v24jniyukaq7yw5kj3h55ena45d6sx.png/900px-%E8%B7%83%E8%BF%81025-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」025-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/2/28/2ghspcrj4fbhvjnaoyjoz67zw0zecng.png/900px-%E8%B7%83%E8%BF%81026-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」026-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.5上半",
-        "timer": "2.5版本更新后 ~ 2024/10/02 11:59",
-        "s": "我将，巡征追猎",
+        "version": "2.5下半",
+        "timer": "2024/10/02 12:00 ~ 2024/10/22 15:00",
+        "s": "唯有香如故",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/d/df/53dgod1vym8rrl41k7pxb5w6jri22aj.png/45px-%E6%88%91%E5%B0%86%EF%BC%8C%E5%B7%A1%E5%BE%81%E8%BF%BD%E7%8C%8E.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/8/85/bxpa26qskqqrzv0wjl8pupqxjhzdlg3.png/45px-%E5%94%AF%E6%9C%89%E9%A6%99%E5%A6%82%E6%95%85.png"
         ],
         "a": [
-            "论剑",
-            "决心如汗珠般闪耀",
-            "「我」的诞生"
+            "黑夜如影随行",
+            "同一种心情",
+            "与行星相会"
         ],
-        "img_path": "img/sr/history/「流光定影」025-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」026-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/3/3d/4cjctbwh1lhjtdd1s391cqc7r0mwo64.png/900px-%E8%B7%83%E8%BF%81025-2%E6%9C%9F.png.jpeg",
@@ -2848,38 +2812,38 @@
         "img_path": "img/sr/history/「真意之汇」025-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/9/9a/hq2r7tm628hgatrhd6bazm5g0tkk92h.png/900px-%E8%B7%83%E8%BF%81024-1%E6%9C%9F.png.jpeg",
-        "title": "「鼎中捭阖」024-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/2/27/k4ahe5m2ydlaeq52h94tnr77rdkln48.png/900px-%E8%B7%83%E8%BF%81025-1%E6%9C%9F.png.jpeg",
+        "title": "「飙驭霆击」025-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.4下半",
-        "timer": "2024/08/21 12:00 ~ 2024/09/09 15:00",
-        "s": "椒丘",
+        "version": "2.5上半",
+        "timer": "2.5版本更新后 ~ 2024/10/02 11:59",
+        "s": "飞霄",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/e/e0/qaochn30qkct2gzvcop1l7galoy9d63.png/45px-%E6%A4%92%E4%B8%98.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/d/df/iq1o5mvremm66200xe7a5klm5lb1vc4.png/45px-%E9%A3%9E%E9%9C%84.png"
         ],
         "a": [
-            "虎克",
-            "桂乃芬",
-            "阿兰"
+            "貊泽",
+            "艾丝妲",
+            "卢卡"
         ],
-        "img_path": "img/sr/history/「鼎中捭阖」024-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「飙驭霆击」025-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/e/ef/r1i8881p5ievlvjtxr84qntz7fivkmz.png/900px-%E8%B7%83%E8%BF%81024-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」024-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/5/5c/6v24jniyukaq7yw5kj3h55ena45d6sx.png/900px-%E8%B7%83%E8%BF%81025-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」025-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.4下半",
-        "timer": "2024/08/21 12:00 ~ 2024/09/09 15:00",
-        "s": "那无数个春天",
+        "version": "2.5上半",
+        "timer": "2.5版本更新后 ~ 2024/10/02 11:59",
+        "s": "我将，巡征追猎",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/5/5a/2lmhn3vxhauxg7slc5yjtkoqaqhofyo.png/45px-%E9%82%A3%E6%97%A0%E6%95%B0%E4%B8%AA%E6%98%A5%E5%A4%A9.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/d/df/53dgod1vym8rrl41k7pxb5w6jri22aj.png/45px-%E6%88%91%E5%B0%86%EF%BC%8C%E5%B7%A1%E5%BE%81%E8%BF%BD%E7%8C%8E.png"
         ],
         "a": [
-            "芳华待灼",
-            "猎物的视线",
-            "秘密誓心"
+            "论剑",
+            "决心如汗珠般闪耀",
+            "「我」的诞生"
         ],
-        "img_path": "img/sr/history/「流光定影」024-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」025-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/c/c3/p5fkrbujqihsh13gj15qwukqobtet84.png/900px-%E8%B7%83%E8%BF%81024-2%E6%9C%9F.png.jpeg",
@@ -2916,38 +2880,38 @@
         "img_path": "img/sr/history/「溯回忆象」024-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/b/bb/rqf1s20rztfhsxf4bf1ftoxya0loxf0.png/900px-%E8%B7%83%E8%BF%81023-1%E6%9C%9F.png.jpeg",
-        "title": "「掷山破云」023-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/9/9a/hq2r7tm628hgatrhd6bazm5g0tkk92h.png/900px-%E8%B7%83%E8%BF%81024-1%E6%9C%9F.png.jpeg",
+        "title": "「鼎中捭阖」024-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.4上半",
-        "timer": "2.4版本更新后 ~ 2024/08/21 11:59",
-        "s": "云璃",
+        "version": "2.4下半",
+        "timer": "2024/08/21 12:00 ~ 2024/09/09 15:00",
+        "s": "椒丘",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/d/d9/q1kzn8lehteph6x95tlyzjzf9re3ek8.png/45px-%E4%BA%91%E7%92%83.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/e/e0/qaochn30qkct2gzvcop1l7galoy9d63.png/45px-%E6%A4%92%E4%B8%98.png"
         ],
         "a": [
-            "寒鸦",
-            "驭空",
-            "玲可"
+            "虎克",
+            "桂乃芬",
+            "阿兰"
         ],
-        "img_path": "img/sr/history/「掷山破云」023-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「鼎中捭阖」024-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/9/91/39wa2mo8eh9u6o24j4wt6ud3j8i27xw.png/900px-%E8%B7%83%E8%BF%81023-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」023-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/e/ef/r1i8881p5ievlvjtxr84qntz7fivkmz.png/900px-%E8%B7%83%E8%BF%81024-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」024-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.4上半",
-        "timer": "2.4版本更新后 ~ 2024/08/21 11:59",
-        "s": "落日时起舞",
+        "version": "2.4下半",
+        "timer": "2024/08/21 12:00 ~ 2024/09/09 15:00",
+        "s": "那无数个春天",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/d/d2/c4luysg9im43c6gbz319m9lo0eb9uga.png/45px-%E8%90%BD%E6%97%A5%E6%97%B6%E8%B5%B7%E8%88%9E.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/5/5a/2lmhn3vxhauxg7slc5yjtkoqaqhofyo.png/45px-%E9%82%A3%E6%97%A0%E6%95%B0%E4%B8%AA%E6%98%A5%E5%A4%A9.png"
         ],
         "a": [
-            "鼹鼠党欢迎你",
-            "此时恰好",
-            "「我」的诞生"
+            "芳华待灼",
+            "猎物的视线",
+            "秘密誓心"
         ],
-        "img_path": "img/sr/history/「流光定影」023-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」024-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/b/b0/n19fx7wo410rw8me8r0tvb0lfoe2zi6.png/900px-%E8%B7%83%E8%BF%81023-2%E6%9C%9F.png.jpeg",
@@ -2984,38 +2948,38 @@
         "img_path": "img/sr/history/「溯回忆象」023-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/0/04/bf9bdmpyixndnjw5dngwozk11lj2994.png/900px-%E8%B7%83%E8%BF%81022-1%E6%9C%9F.png.jpeg",
-        "title": "「质生契运」022-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/b/bb/rqf1s20rztfhsxf4bf1ftoxya0loxf0.png/900px-%E8%B7%83%E8%BF%81023-1%E6%9C%9F.png.jpeg",
+        "title": "「掷山破云」023-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.3下半",
-        "timer": "2024/07/10 12:00 ~ 2024/07/30 15:00",
-        "s": "翡翠",
+        "version": "2.4上半",
+        "timer": "2.4版本更新后 ~ 2024/08/21 11:59",
+        "s": "云璃",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/e/ec/4er3t2hcgkmytigzjj4ralmhbn0gwf6.png/45px-%E7%BF%A1%E7%BF%A0.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/d/d9/q1kzn8lehteph6x95tlyzjzf9re3ek8.png/45px-%E4%BA%91%E7%92%83.png"
         ],
         "a": [
-            "希露瓦",
-            "娜塔莎",
-            "艾丝妲"
+            "寒鸦",
+            "驭空",
+            "玲可"
         ],
-        "img_path": "img/sr/history/「质生契运」022-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「掷山破云」023-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/4/47/jetqk8lue4xlo8gkwf09x1gdeo9wwci.png/900px-%E8%B7%83%E8%BF%81022-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」022-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/9/91/39wa2mo8eh9u6o24j4wt6ud3j8i27xw.png/900px-%E8%B7%83%E8%BF%81023-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」023-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.3下半",
-        "timer": "2024/07/10 12:00 ~ 2024/07/30 15:00",
-        "s": "偏偏希望无价",
+        "version": "2.4上半",
+        "timer": "2.4版本更新后 ~ 2024/08/21 11:59",
+        "s": "落日时起舞",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/0/00/642vnhjuwvju90lee2g5qt2cmzvmjwb.png/45px-%E5%81%8F%E5%81%8F%E5%B8%8C%E6%9C%9B%E6%97%A0%E4%BB%B7.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/d/d2/c4luysg9im43c6gbz319m9lo0eb9uga.png/45px-%E8%90%BD%E6%97%A5%E6%97%B6%E8%B5%B7%E8%88%9E.png"
         ],
         "a": [
-            "同一种心情",
-            "宇宙市场趋势",
-            "谐乐静默之后"
+            "鼹鼠党欢迎你",
+            "此时恰好",
+            "「我」的诞生"
         ],
-        "img_path": "img/sr/history/「流光定影」022-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」023-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/b/b0/eccb5jj3xevoh95wazrd92qnnmslkrx.png/900px-%E8%B7%83%E8%BF%81022-2%E6%9C%9F.png.jpeg",
@@ -3052,38 +3016,38 @@
         "img_path": "img/sr/history/「溯回忆象」022-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/7/7a/fa64ia3mn72tc541mkz8iy24uw88kox.png/900px-%E8%B7%83%E8%BF%81021-1%E6%9C%9F.png.jpeg",
-        "title": "「盈茧炽盛」021-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/0/04/bf9bdmpyixndnjw5dngwozk11lj2994.png/900px-%E8%B7%83%E8%BF%81022-1%E6%9C%9F.png.jpeg",
+        "title": "「质生契运」022-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.3上半",
-        "timer": "2.3版本更新后 ~ 2024/07/10 11:59",
-        "s": "流萤",
+        "version": "2.3下半",
+        "timer": "2024/07/10 12:00 ~ 2024/07/30 15:00",
+        "s": "翡翠",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/6/6e/loo8cnidyavnbgut84xmcgth6vdl5a0.png/45px-%E6%B5%81%E8%90%A4.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/e/ec/4er3t2hcgkmytigzjj4ralmhbn0gwf6.png/45px-%E7%BF%A1%E7%BF%A0.png"
         ],
         "a": [
-            "加拉赫",
-            "米沙",
-            "雪衣"
+            "希露瓦",
+            "娜塔莎",
+            "艾丝妲"
         ],
-        "img_path": "img/sr/history/「盈茧炽盛」021-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「质生契运」022-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/8/87/tda6v774hgw8hi1yui8g4n2d6envqv6.png/900px-%E8%B7%83%E8%BF%81021-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」021-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/4/47/jetqk8lue4xlo8gkwf09x1gdeo9wwci.png/900px-%E8%B7%83%E8%BF%81022-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」022-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.3上半",
-        "timer": "2.3版本更新后 ~ 2024/07/10 11:59",
-        "s": "梦应归于何处",
+        "version": "2.3下半",
+        "timer": "2024/07/10 12:00 ~ 2024/07/30 15:00",
+        "s": "偏偏希望无价",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/9/97/9hgw5hentvblnrhzra15e143qbtjdv1.png/45px-%E6%A2%A6%E5%BA%94%E5%BD%92%E4%BA%8E%E4%BD%95%E5%A4%84.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/0/00/642vnhjuwvju90lee2g5qt2cmzvmjwb.png/45px-%E5%81%8F%E5%81%8F%E5%B8%8C%E6%9C%9B%E6%97%A0%E4%BB%B7.png"
         ],
         "a": [
-            "记忆中的模样",
-            "余生的第一天",
-            "猎物的视线"
+            "同一种心情",
+            "宇宙市场趋势",
+            "谐乐静默之后"
         ],
-        "img_path": "img/sr/history/「流光定影」021-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」022-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/a/a6/j5txa3c0z7mlwd13au5it5zc2kukjh6.png/900px-%E8%B7%83%E8%BF%81021-2%E6%9C%9F.png.jpeg",
@@ -3120,38 +3084,38 @@
         "img_path": "img/sr/history/「溯回忆象」021-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/b/b0/ckpwlxxwlhwp3voa9demalssjhzr46z.png/900px-%E8%B7%83%E8%BF%81020-1%E6%9C%9F.png.jpeg",
-        "title": "「扬尘孤星」020-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/7/7a/fa64ia3mn72tc541mkz8iy24uw88kox.png/900px-%E8%B7%83%E8%BF%81021-1%E6%9C%9F.png.jpeg",
+        "title": "「盈茧炽盛」021-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.2下半",
-        "timer": "2024/05/29 12:00 ~ 2024/06/18 15:00",
-        "s": "波提欧",
+        "version": "2.3上半",
+        "timer": "2.3版本更新后 ~ 2024/07/10 11:59",
+        "s": "流萤",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/d/da/5wtfcz4garqrmk9k3jbq0vc5x45lgu3.png/45px-%E6%B3%A2%E6%8F%90%E6%AC%A7.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/6/6e/loo8cnidyavnbgut84xmcgth6vdl5a0.png/45px-%E6%B5%81%E8%90%A4.png"
         ],
         "a": [
-            "佩拉",
-            "卢卡",
-            "虎克"
+            "加拉赫",
+            "米沙",
+            "雪衣"
         ],
-        "img_path": "img/sr/history/「扬尘孤星」020-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「盈茧炽盛」021-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/2/2a/srj5bub24akua16mug78sro5zzy2e9l.png/900px-%E8%B7%83%E8%BF%81020-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」020-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/8/87/tda6v774hgw8hi1yui8g4n2d6envqv6.png/900px-%E8%B7%83%E8%BF%81021-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」021-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.2下半",
-        "timer": "2024/05/29 12:00 ~ 2024/06/18 15:00",
-        "s": "驶向第二次生命",
+        "version": "2.3上半",
+        "timer": "2.3版本更新后 ~ 2024/07/10 11:59",
+        "s": "梦应归于何处",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/f/ff/i0df57yj4zoqi9ij944mc20innski09.png/45px-%E9%A9%B6%E5%90%91%E7%AC%AC%E4%BA%8C%E6%AC%A1%E7%94%9F%E5%91%BD.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/9/97/9hgw5hentvblnrhzra15e143qbtjdv1.png/45px-%E6%A2%A6%E5%BA%94%E5%BD%92%E4%BA%8E%E4%BD%95%E5%A4%84.png"
         ],
         "a": [
-            "天才们的休憩",
-            "秘密誓心",
-            "朗道的选择"
+            "记忆中的模样",
+            "余生的第一天",
+            "猎物的视线"
         ],
-        "img_path": "img/sr/history/「流光定影」020-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」021-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/8/84/9jsv2dxh17x0q54dnoy70owjrjbfxkt.png/900px-%E8%B7%83%E8%BF%81020-2%E6%9C%9F.png.jpeg",
@@ -3188,38 +3152,38 @@
         "img_path": "img/sr/history/「溯回忆象」020-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/7/7b/51jnolhie2zg0pon0vud8b42qqmh6gc.png/900px-%E8%B7%83%E8%BF%81019-1%E6%9C%9F.png.jpeg",
-        "title": "「翼声纯律」019-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/b/b0/ckpwlxxwlhwp3voa9demalssjhzr46z.png/900px-%E8%B7%83%E8%BF%81020-1%E6%9C%9F.png.jpeg",
+        "title": "「扬尘孤星」020-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.2上半",
-        "timer": "2.2版本更新后 ~ 2024/05/29 11:59",
-        "s": "知更鸟",
+        "version": "2.2下半",
+        "timer": "2024/05/29 12:00 ~ 2024/06/18 15:00",
+        "s": "波提欧",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/4/45/mcybqtbsmow098ik7nu1dq1jmef7bmc.png/45px-%E7%9F%A5%E6%9B%B4%E9%B8%9F.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/d/da/5wtfcz4garqrmk9k3jbq0vc5x45lgu3.png/45px-%E6%B3%A2%E6%8F%90%E6%AC%A7.png"
         ],
         "a": [
-            "三月七•存护",
-            "寒鸦",
-            "雪衣"
+            "佩拉",
+            "卢卡",
+            "虎克"
         ],
-        "img_path": "img/sr/history/「翼声纯律」019-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「扬尘孤星」020-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/b/ba/19htahuoof2xeb0nw4lmm2f9t6tnopi.png/900px-%E8%B7%83%E8%BF%81019-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」019-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/2/2a/srj5bub24akua16mug78sro5zzy2e9l.png/900px-%E8%B7%83%E8%BF%81020-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」020-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.2上半",
-        "timer": "2.2版本更新后 ~ 2024/05/29 11:59",
-        "s": "夜色流光溢彩",
+        "version": "2.2下半",
+        "timer": "2024/05/29 12:00 ~ 2024/06/18 15:00",
+        "s": "驶向第二次生命",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/2/2a/83gcsilph5bmptedtiqkoaflk1zx5at.png/45px-%E5%A4%9C%E8%89%B2%E6%B5%81%E5%85%89%E6%BA%A2%E5%BD%A9.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/f/ff/i0df57yj4zoqi9ij944mc20innski09.png/45px-%E9%A9%B6%E5%90%91%E7%AC%AC%E4%BA%8C%E6%AC%A1%E7%94%9F%E5%91%BD.png"
         ],
         "a": [
-            "论剑",
-            "无边曼舞",
-            "此时恰好"
+            "天才们的休憩",
+            "秘密誓心",
+            "朗道的选择"
         ],
-        "img_path": "img/sr/history/「流光定影」019-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」020-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/c/ca/2u01wh2fb31j9smc4asyrmqmt8zsurq.png/900px-%E8%B7%83%E8%BF%81019-2%E6%9C%9F.png.jpeg",
@@ -3256,38 +3220,38 @@
         "img_path": "img/sr/history/「溯回忆象」019-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/f/fe/dpnb8poa5iuolfdid3zcpkt90bwvn31.png/900px-%E8%B7%83%E8%BF%81018-1%E6%9C%9F.png.jpeg",
-        "title": "「囚石铸金」018-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/7/7b/51jnolhie2zg0pon0vud8b42qqmh6gc.png/900px-%E8%B7%83%E8%BF%81019-1%E6%9C%9F.png.jpeg",
+        "title": "「翼声纯律」019-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.1下半",
-        "timer": "2024/04/17 12:00 ~ 2024/05/07 15:00",
-        "s": "砂金",
+        "version": "2.2上半",
+        "timer": "2.2版本更新后 ~ 2024/05/29 11:59",
+        "s": "知更鸟",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/8/81/b88dlc8dr8gocikr1x7gpfke3m2n0q0.png/45px-%E7%A0%82%E9%87%91.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/4/45/mcybqtbsmow098ik7nu1dq1jmef7bmc.png/45px-%E7%9F%A5%E6%9B%B4%E9%B8%9F.png"
         ],
         "a": [
-            "玲可",
-            "卢卡",
-            "希露瓦"
+            "三月七•存护",
+            "寒鸦",
+            "雪衣"
         ],
-        "img_path": "img/sr/history/「囚石铸金」018-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「翼声纯律」019-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/2/24/rugwp1njvkyh21jh49tvy4t9b041tvq.png/900px-%E8%B7%83%E8%BF%81018-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」018-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/b/ba/19htahuoof2xeb0nw4lmm2f9t6tnopi.png/900px-%E8%B7%83%E8%BF%81019-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」019-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.1下半",
-        "timer": "2024/04/17 12:00 ~ 2024/05/07 15:00",
-        "s": "命运从未公平",
+        "version": "2.2上半",
+        "timer": "2.2版本更新后 ~ 2024/05/29 11:59",
+        "s": "夜色流光溢彩",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/6/63/fqe7u18gzj9w4dzckopxc8izgczrbat.png/45px-%E5%91%BD%E8%BF%90%E4%BB%8E%E6%9C%AA%E5%85%AC%E5%B9%B3.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/2/2a/83gcsilph5bmptedtiqkoaflk1zx5at.png/45px-%E5%A4%9C%E8%89%B2%E6%B5%81%E5%85%89%E6%BA%A2%E5%BD%A9.png"
         ],
         "a": [
-            "两个人的演唱会",
-            "同一种心情",
-            "别让世界静下来"
+            "论剑",
+            "无边曼舞",
+            "此时恰好"
         ],
-        "img_path": "img/sr/history/「流光定影」018-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」019-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/a/a6/5ucsei5ix31dqjx2lmzciujpnpbtsh7.png/900px-%E8%B7%83%E8%BF%81018-2%E6%9C%9F.png.jpeg",
@@ -3324,38 +3288,38 @@
         "img_path": "img/sr/history/「溯回忆象」018-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/5/53/67vt25n23c4r883jyfnyczy8cb3ee59.png/900px-%E8%B7%83%E8%BF%81017-1%E6%9C%9F.png.jpeg",
-        "title": "「远辞畴昔」017-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/f/fe/dpnb8poa5iuolfdid3zcpkt90bwvn31.png/900px-%E8%B7%83%E8%BF%81018-1%E6%9C%9F.png.jpeg",
+        "title": "「囚石铸金」018-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.1上半",
-        "timer": "2.1版本更新后 ~ 2024/04/17 11:59",
-        "s": "黄泉",
+        "version": "2.1下半",
+        "timer": "2024/04/17 12:00 ~ 2024/05/07 15:00",
+        "s": "砂金",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/e/e8/7s1eiyi9q7kjk4ow4wcov33bjiokhwx.png/45px-%E9%BB%84%E6%B3%89.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/8/81/b88dlc8dr8gocikr1x7gpfke3m2n0q0.png/45px-%E7%A0%82%E9%87%91.png"
         ],
         "a": [
-            "加拉赫",
-            "佩拉",
-            "丹恒"
+            "玲可",
+            "卢卡",
+            "希露瓦"
         ],
-        "img_path": "img/sr/history/「远辞畴昔」017-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「囚石铸金」018-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/9/94/gsnlq5f5lbikqshle6s1bofm1mlnp5x.png/900px-%E8%B7%83%E8%BF%81017-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」017-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/2/24/rugwp1njvkyh21jh49tvy4t9b041tvq.png/900px-%E8%B7%83%E8%BF%81018-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」018-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.1上半",
-        "timer": "2.1版本更新后 ~ 2024/04/17 11:59",
-        "s": "行于流逝的岸",
+        "version": "2.1下半",
+        "timer": "2024/04/17 12:00 ~ 2024/05/07 15:00",
+        "s": "命运从未公平",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/c/cd/aibtuk0o5dt19zp72g0v3ni27ynxxbl.png/45px-%E8%A1%8C%E4%BA%8E%E6%B5%81%E9%80%9D%E7%9A%84%E5%B2%B8.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/6/63/fqe7u18gzj9w4dzckopxc8izgczrbat.png/45px-%E5%91%BD%E8%BF%90%E4%BB%8E%E6%9C%AA%E5%85%AC%E5%B9%B3.png"
         ],
         "a": [
-            "晚安与睡颜",
-            "一场术后对话",
-            "点个关注吧！"
+            "两个人的演唱会",
+            "同一种心情",
+            "别让世界静下来"
         ],
-        "img_path": "img/sr/history/「流光定影」017-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」018-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/e/e2/pc914isw4vgd472qlu3mfu489ca7q5k.png/900px-%E8%B7%83%E8%BF%81017-2%E6%9C%9F.png.jpeg",
@@ -3392,38 +3356,38 @@
         "img_path": "img/sr/history/「溯回忆象」017-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/9/9a/b48yokec0x5bo2xf194yehypdup1z9a.png/900px-%E8%B7%83%E8%BF%81016-1%E6%9C%9F.png.jpeg",
-        "title": "「焰锦游鱼」016-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/5/53/67vt25n23c4r883jyfnyczy8cb3ee59.png/900px-%E8%B7%83%E8%BF%81017-1%E6%9C%9F.png.jpeg",
+        "title": "「远辞畴昔」017-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.0下半",
-        "timer": "2024/02/29 12:00 ~ 2024/03/26 15:00",
-        "s": "花火",
+        "version": "2.1上半",
+        "timer": "2.1版本更新后 ~ 2024/04/17 11:59",
+        "s": "黄泉",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/9/90/jf5yte1ote51iepifi8i75wifww5ybe.png/45px-%E8%8A%B1%E7%81%AB.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/e/e8/7s1eiyi9q7kjk4ow4wcov33bjiokhwx.png/45px-%E9%BB%84%E6%B3%89.png"
         ],
         "a": [
-            "桑博",
-            "青雀",
-            "寒鸦"
+            "加拉赫",
+            "佩拉",
+            "丹恒"
         ],
-        "img_path": "img/sr/history/「焰锦游鱼」016-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「远辞畴昔」017-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/3/3b/jzl2i409fvm3yy5mzw144euanxpnvgn.png/900px-%E8%B7%83%E8%BF%81016-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」016-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/9/94/gsnlq5f5lbikqshle6s1bofm1mlnp5x.png/900px-%E8%B7%83%E8%BF%81017-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」017-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.0下半",
-        "timer": "2024/02/29 12:00 ~ 2024/03/26 15:00",
-        "s": "游戏尘寰",
+        "version": "2.1上半",
+        "timer": "2.1版本更新后 ~ 2024/04/17 11:59",
+        "s": "行于流逝的岸",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/4/40/cjkwkkdlpbyfu5rh292fgc5dl8c09wj.png/45px-%E6%B8%B8%E6%88%8F%E5%B0%98%E5%AF%B0.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/c/cd/aibtuk0o5dt19zp72g0v3ni27ynxxbl.png/45px-%E8%A1%8C%E4%BA%8E%E6%B5%81%E9%80%9D%E7%9A%84%E5%B2%B8.png"
         ],
         "a": [
-            "与行星相会",
-            "在蓝天下",
-            "天才们的休憩"
+            "晚安与睡颜",
+            "一场术后对话",
+            "点个关注吧！"
         ],
-        "img_path": "img/sr/history/「流光定影」016-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」017-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/c/c5/anbcvrmu0cj1egujltok8860327v7tw.png/900px-%E8%B7%83%E8%BF%81016-2%E6%9C%9F.png.jpeg",
@@ -3460,38 +3424,38 @@
         "img_path": "img/sr/history/「溯回忆象」016-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/1/18/igft9a5mcwd6h9u9krp0bravwq5bk91.png/900px-%E8%B7%83%E8%BF%81015-1%E6%9C%9F.png.jpeg",
-        "title": "「镜映婆娑」015-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/9/9a/b48yokec0x5bo2xf194yehypdup1z9a.png/900px-%E8%B7%83%E8%BF%81016-1%E6%9C%9F.png.jpeg",
+        "title": "「焰锦游鱼」016-1期角色活动跃迁",
         "type": "角色",
-        "version": "2.0上半",
-        "timer": "2.0版本更新后 ~ 2024/02/29 11:59",
-        "s": "黑天鹅",
+        "version": "2.0下半",
+        "timer": "2024/02/29 12:00 ~ 2024/03/26 15:00",
+        "s": "花火",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/b/b8/qrev74l35vj8n7kwpcpr8ud9b41ni1a.png/45px-%E9%BB%91%E5%A4%A9%E9%B9%85.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/9/90/jf5yte1ote51iepifi8i75wifww5ybe.png/45px-%E8%8A%B1%E7%81%AB.png"
         ],
         "a": [
-            "米沙",
-            "停云",
-            "桂乃芬"
+            "桑博",
+            "青雀",
+            "寒鸦"
         ],
-        "img_path": "img/sr/history/「镜映婆娑」015-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「焰锦游鱼」016-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/f/ff/9ql65vd0ou5dewvj1m0fcu7n9xu49dq.png/900px-%E8%B7%83%E8%BF%81015-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」015-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/3/3b/jzl2i409fvm3yy5mzw144euanxpnvgn.png/900px-%E8%B7%83%E8%BF%81016-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」016-1期光锥活动跃迁",
         "type": "武器",
-        "version": "2.0上半",
-        "timer": "2.0版本更新后 ~ 2024/02/29 11:59",
-        "s": "重塑时光之忆",
+        "version": "2.0下半",
+        "timer": "2024/02/29 12:00 ~ 2024/03/26 15:00",
+        "s": "游戏尘寰",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/6/60/1dqan418sbv4dtlcusymmi1rmtzgjrl.png/45px-%E9%87%8D%E5%A1%91%E6%97%B6%E5%85%89%E4%B9%8B%E5%BF%86.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/4/40/cjkwkkdlpbyfu5rh292fgc5dl8c09wj.png/45px-%E6%B8%B8%E6%88%8F%E5%B0%98%E5%AF%B0.png"
         ],
         "a": [
-            "铭记于心的约定",
-            "决心如汗珠般闪耀",
-            "舞！舞！舞！"
+            "与行星相会",
+            "在蓝天下",
+            "天才们的休憩"
         ],
-        "img_path": "img/sr/history/「流光定影」015-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」016-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/8/8f/6dag2lrg7u133sl8hxcdl5zwytgs4c4.png/900px-%E8%B7%83%E8%BF%81015-2%E6%9C%9F.png.jpeg",
@@ -3528,38 +3492,38 @@
         "img_path": "img/sr/history/「溯回忆象」015-2期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/f/f9/1zggcae4feqzyn9i07z1euvoc5jn7xz.png/900px-%E8%B7%83%E8%BF%81014-1%E6%9C%9F.png.jpeg",
-        "title": "「万物皆流」014-1期角色活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/1/18/igft9a5mcwd6h9u9krp0bravwq5bk91.png/900px-%E8%B7%83%E8%BF%81015-1%E6%9C%9F.png.jpeg",
+        "title": "「镜映婆娑」015-1期角色活动跃迁",
         "type": "角色",
-        "version": "1.6下半",
-        "timer": "2024/01/17 12:00 ~ 2024/02/05 15:00",
-        "s": "真理医生",
+        "version": "2.0上半",
+        "timer": "2.0版本更新后 ~ 2024/02/29 11:59",
+        "s": "黑天鹅",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/e/e8/2vsc3pe7c2e1jly7wm2idvz6t2m31d8.png/45px-%E7%9C%9F%E7%90%86%E5%8C%BB%E7%94%9F.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/b/b8/qrev74l35vj8n7kwpcpr8ud9b41ni1a.png/45px-%E9%BB%91%E5%A4%A9%E9%B9%85.png"
         ],
         "a": [
-            "素裳",
-            "娜塔莎",
-            "虎克"
+            "米沙",
+            "停云",
+            "桂乃芬"
         ],
-        "img_path": "img/sr/history/「万物皆流」014-1期角色活动跃迁.png"
+        "img_path": "img/sr/history/「镜映婆娑」015-1期角色活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/d/df/1j74bzop6xo8e9tx1l2p4beo0j27g95.png/900px-%E8%B7%83%E8%BF%81014-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「流光定影」014-1期光锥活动跃迁",
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/f/ff/9ql65vd0ou5dewvj1m0fcu7n9xu49dq.png/900px-%E8%B7%83%E8%BF%81015-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」015-1期光锥活动跃迁",
         "type": "武器",
-        "version": "1.6下半",
-        "timer": "2024/01/17 12:00 ~ 2024/02/05 15:00",
-        "s": "纯粹思维的洗礼",
+        "version": "2.0上半",
+        "timer": "2.0版本更新后 ~ 2024/02/29 11:59",
+        "s": "重塑时光之忆",
         "s_imgs": [
-            "https://patchwiki.biligame.com/images/sr/thumb/5/56/nur8kwlpu961g0wt7xlzvu1akautd02.png/45px-%E7%BA%AF%E7%B2%B9%E6%80%9D%E7%BB%B4%E7%9A%84%E6%B4%97%E7%A4%BC.png"
+            "https://patchwiki.biligame.com/images/sr/thumb/6/60/1dqan418sbv4dtlcusymmi1rmtzgjrl.png/45px-%E9%87%8D%E5%A1%91%E6%97%B6%E5%85%89%E4%B9%8B%E5%BF%86.png"
         ],
         "a": [
-            "此时恰好",
-            "唯有沉默",
-            "朗道的选择"
+            "铭记于心的约定",
+            "决心如汗珠般闪耀",
+            "舞！舞！舞！"
         ],
-        "img_path": "img/sr/history/「流光定影」014-1期光锥活动跃迁.png"
+        "img_path": "img/sr/history/「流光定影」015-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/4/49/e9yxtr71r9vk95z1y0b375ok485zsjy.png/900px-%E8%B7%83%E8%BF%81014-2%E6%9C%9F.png.jpeg",
@@ -3594,6 +3558,40 @@
             "朗道的选择"
         ],
         "img_path": "img/sr/history/「溯回忆象」014-2期光锥活动跃迁.png"
+    },
+    {
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/f/f9/1zggcae4feqzyn9i07z1euvoc5jn7xz.png/900px-%E8%B7%83%E8%BF%81014-1%E6%9C%9F.png.jpeg",
+        "title": "「万物皆流」014-1期角色活动跃迁",
+        "type": "角色",
+        "version": "1.6下半",
+        "timer": "2024/01/17 12:00 ~ 2024/02/05 15:00",
+        "s": "真理医生",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/e/e8/2vsc3pe7c2e1jly7wm2idvz6t2m31d8.png/45px-%E7%9C%9F%E7%90%86%E5%8C%BB%E7%94%9F.png"
+        ],
+        "a": [
+            "素裳",
+            "娜塔莎",
+            "虎克"
+        ],
+        "img_path": "img/sr/history/「万物皆流」014-1期角色活动跃迁.png"
+    },
+    {
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/d/df/1j74bzop6xo8e9tx1l2p4beo0j27g95.png/900px-%E8%B7%83%E8%BF%81014-1%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「流光定影」014-1期光锥活动跃迁",
+        "type": "武器",
+        "version": "1.6下半",
+        "timer": "2024/01/17 12:00 ~ 2024/02/05 15:00",
+        "s": "纯粹思维的洗礼",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/5/56/nur8kwlpu961g0wt7xlzvu1akautd02.png/45px-%E7%BA%AF%E7%B2%B9%E6%80%9D%E7%BB%B4%E7%9A%84%E6%B4%97%E7%A4%BC.png"
+        ],
+        "a": [
+            "此时恰好",
+            "唯有沉默",
+            "朗道的选择"
+        ],
+        "img_path": "img/sr/history/「流光定影」014-1期光锥活动跃迁.png"
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/c/c4/nbjj820f7tnawyur7n21u3ppkktfwau.png/900px-%E8%B7%83%E8%BF%81013-1%E6%9C%9F.png.jpeg",
@@ -3698,9 +3696,9 @@
         "img_path": "img/sr/history/「流光定影」012-1期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/7/72/3gkyhjvqorvcwzbpr56z7wgf385a4vq.png/900px-%E8%B7%83%E8%BF%81012-2%E6%9C%9F.png.jpeg",
-        "title": "「零号协议」012-2期角色活动跃迁",
-        "type": "角色",
+        "img": "",
+        "title": "",
+        "type": "武器",
         "version": "1.5下半",
         "timer": "2023/12/06 12:00 ~ 2023/12/26 15:00",
         "s": "银狼",
@@ -3712,11 +3710,11 @@
             "玲可",
             "艾丝妲"
         ],
-        "img_path": "img/sr/history/「零号协议」012-2期角色活动跃迁.png"
+        "img_path": ""
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/7/7f/drv3qebm3ireu72aug4mlxes31f1uea.png/900px-%E8%B7%83%E8%BF%81012-2%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
-        "title": "「溯回忆象」012-2期光锥活动跃迁",
+        "img": "",
+        "title": "",
         "type": "武器",
         "version": "1.5下半",
         "timer": "2023/12/06 12:00 ~ 2023/12/26 15:00",
@@ -3729,7 +3727,7 @@
             "一场术后对话",
             "「我」的诞生"
         ],
-        "img_path": "img/sr/history/「溯回忆象」012-2期光锥活动跃迁.png"
+        "img_path": ""
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/4/43/759n460kua03x5x0nbwdwlxsfi75zul.png/900px-%E8%B7%83%E8%BF%81011%E6%9C%9F.png.jpeg",
@@ -3800,9 +3798,9 @@
         "img_path": "img/sr/history/「流光定影」010-1期光锥活动跃迁.png"
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/6/65/cx1ei4ztj240hy398pfp1f7p3jobmyy.png/900px-%E8%B7%83%E8%BF%81010-2%E6%9C%9F.png",
-        "title": "「蝶立锋锷」010-2期角色活动跃迁",
-        "type": "角色",
+        "img": "",
+        "title": "",
+        "type": "武器",
         "version": "1.4下半",
         "timer": "2023/10/27 12:00 ~ 2023/11/14 15:00",
         "s": "希儿",
@@ -3814,11 +3812,11 @@
             "卢卡",
             "素裳"
         ],
-        "img_path": "img/sr/history/「蝶立锋锷」010-2期角色活动跃迁.png"
+        "img_path": ""
     },
     {
-        "img": "https://patchwiki.biligame.com/images/sr/thumb/c/c7/kt7ftycpan7cauzxcsvoa71e8xnv321.png/900px-%E8%B7%83%E8%BF%81010-2%E6%9C%9F%E5%85%89%E9%94%A5.png",
-        "title": "「溯回忆象」010-2期光锥活动跃迁",
+        "img": "",
+        "title": "",
         "type": "武器",
         "version": "1.4下半",
         "timer": "2023/10/27 12:00 ~ 2023/11/14 15:00",
@@ -3831,7 +3829,7 @@
             "决心如汗珠般闪耀",
             "唯有沉默"
         ],
-        "img_path": "img/sr/history/「溯回忆象」010-2期光锥活动跃迁.png"
+        "img_path": ""
     },
     {
         "img": "https://patchwiki.biligame.com/images/sr/thumb/2/26/b9ifaoc2swmvkmv3ecemhnozpaueti7.png/900px-%E8%B7%83%E8%BF%81009%E6%9C%9F.png",
@@ -4138,6 +4136,108 @@
             "一场术后对话"
         ],
         "img_path": "img/sr/history/「流光定影」001-1期光锥活动跃迁.png"
+    },
+    {
+        "img": "",
+        "title": "「长夜狩影」角色活动跃迁",
+        "type": "角色",
+        "version": "4.5下半",
+        "timer": "2026/09/12 12:00 ~ 2026/09/28 03:59",
+        "s": "不死途",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/0/04/oha65dklgc3lfjlmazp0t5la8bdkqll.png/45px-%E4%B8%8D%E6%AD%BB%E9%80%94.png"
+        ],
+        "a": [
+            "桑博",
+            "虎克",
+            "桂乃芬"
+        ],
+        "img_path": ""
+    },
+    {
+        "img": "",
+        "title": "「溯回忆象」光锥活动跃迁",
+        "type": "武器",
+        "version": "4.5下半",
+        "timer": "2026/09/12 12:00 ~ 2026/09/28 03:59",
+        "s": "一场谎言的终幕",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/8/8a/38w5dwlm4wvfpkj5sohtc5ocvbti2ww.png/45px-%E4%B8%80%E5%9C%BA%E8%B0%8E%E8%A8%80%E7%9A%84%E7%BB%88%E5%B9%95.png"
+        ],
+        "a": [
+            "唯有沉默",
+            "此时恰好",
+            "故事的下一页"
+        ],
+        "img_path": ""
+    },
+    {
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/7/72/3gkyhjvqorvcwzbpr56z7wgf385a4vq.png/900px-%E8%B7%83%E8%BF%81012-2%E6%9C%9F.png.jpeg",
+        "title": "「零号协议」012-2期角色活动跃迁",
+        "type": "角色",
+        "version": "1.5下半",
+        "timer": "2023/12/06 12:00 ~ 2023/12/26 15:00",
+        "s": "银狼",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/6/6a/fy5jpy31k53qtntk0aetrjq9ior9gs2.png/45px-%E9%93%B6%E7%8B%BC.png"
+        ],
+        "a": [
+            "寒鸦",
+            "玲可",
+            "艾丝妲"
+        ],
+        "img_path": "img/sr/history/「零号协议」012-2期角色活动跃迁.png"
+    },
+    {
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/7/7f/drv3qebm3ireu72aug4mlxes31f1uea.png/900px-%E8%B7%83%E8%BF%81012-2%E6%9C%9F%E5%85%89%E9%94%A5.png.jpeg",
+        "title": "「溯回忆象」012-2期光锥活动跃迁",
+        "type": "武器",
+        "version": "1.5下半",
+        "timer": "2023/12/06 12:00 ~ 2023/12/26 15:00",
+        "s": "雨一直下",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/9/91/5o2f5ztwugkgtr3j0tz89maktzlfib7.png/45px-%E9%9B%A8%E4%B8%80%E7%9B%B4%E4%B8%8B.png"
+        ],
+        "a": [
+            "在蓝天下",
+            "一场术后对话",
+            "「我」的诞生"
+        ],
+        "img_path": "img/sr/history/「溯回忆象」012-2期光锥活动跃迁.png"
+    },
+    {
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/6/65/cx1ei4ztj240hy398pfp1f7p3jobmyy.png/900px-%E8%B7%83%E8%BF%81010-2%E6%9C%9F.png",
+        "title": "「蝶立锋锷」010-2期角色活动跃迁",
+        "type": "角色",
+        "version": "1.4下半",
+        "timer": "2023/10/27 12:00 ~ 2023/11/14 15:00",
+        "s": "希儿",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/3/38/3ugfna3k4fw7dfo0qipt4lfrctt50x0.png/45px-%E5%B8%8C%E5%84%BF.png"
+        ],
+        "a": [
+            "桂乃芬",
+            "卢卡",
+            "素裳"
+        ],
+        "img_path": "img/sr/history/「蝶立锋锷」010-2期角色活动跃迁.png"
+    },
+    {
+        "img": "https://patchwiki.biligame.com/images/sr/thumb/c/c7/kt7ftycpan7cauzxcsvoa71e8xnv321.png/900px-%E8%B7%83%E8%BF%81010-2%E6%9C%9F%E5%85%89%E9%94%A5.png",
+        "title": "「溯回忆象」010-2期光锥活动跃迁",
+        "type": "武器",
+        "version": "1.4下半",
+        "timer": "2023/10/27 12:00 ~ 2023/11/14 15:00",
+        "s": "于夜色中",
+        "s_imgs": [
+            "https://patchwiki.biligame.com/images/sr/thumb/4/41/eamcuipau38z9mmva47rgb1ppsjjb6l.png/45px-%E4%BA%8E%E5%A4%9C%E8%89%B2%E4%B8%AD.png"
+        ],
+        "a": [
+            "鼹鼠党欢迎你",
+            "决心如汗珠般闪耀",
+            "唯有沉默"
+        ],
+        "img_path": "img/sr/history/「溯回忆象」010-2期光锥活动跃迁.png"
     },
     {
         "img": "",
