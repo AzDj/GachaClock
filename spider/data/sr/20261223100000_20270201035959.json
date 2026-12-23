@@ -1,0 +1,152 @@
+[
+    {
+        "title": "「深海勿扰」角色活动跃迁",
+        "type": "角色",
+        "timer": [
+            "2026/12/23 10:00:00",
+            "2027/02/01 03:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "艾莲",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/2/2f/6fd6pv7al0wlmghwdu8t11975qonmdp.png/112px-%E8%89%BE%E8%8E%B2.png",
+                "img_path": "img/sr/艾莲.png"
+            },
+            {
+                "title": "娜塔莎",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/c/c7/3hdrg1xfrx3rn18f1ynh6rxha3smmyc.png/112px-%E5%A8%9C%E5%A1%94%E8%8E%8E.png",
+                "img_path": "img/sr/娜塔莎.png"
+            },
+            {
+                "title": "佩拉",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/4/48/0yerfr40s6ls15ousv1pu8clfeeur5j.png/112px-%E4%BD%A9%E6%8B%89.png",
+                "img_path": "img/sr/佩拉.png"
+            },
+            {
+                "title": "寒鸦",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/2/2a/4wcmkrfx62ngkpa260kjr20dtjk7ctp.png/112px-%E5%AF%92%E9%B8%A6.png",
+                "img_path": "img/sr/寒鸦.png"
+            }
+        ]
+    },
+    {
+        "title": "「芳华绝耀」角色活动跃迁",
+        "type": "角色",
+        "timer": [
+            "2026/12/23 10:00:00",
+            "2027/02/01 03:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "耀嘉音",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/d/d4/hyu672nrihtb0b1i07kiaxe4tlhm4pz.png/112px-%E8%80%80%E5%98%89%E9%9F%B3.png",
+                "img_path": "img/sr/耀嘉音.png"
+            },
+            {
+                "title": "娜塔莎",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/c/c7/3hdrg1xfrx3rn18f1ynh6rxha3smmyc.png/112px-%E5%A8%9C%E5%A1%94%E8%8E%8E.png",
+                "img_path": "img/sr/娜塔莎.png"
+            },
+            {
+                "title": "佩拉",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/4/48/0yerfr40s6ls15ousv1pu8clfeeur5j.png/112px-%E4%BD%A9%E6%8B%89.png",
+                "img_path": "img/sr/佩拉.png"
+            },
+            {
+                "title": "寒鸦",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/2/2a/4wcmkrfx62ngkpa260kjr20dtjk7ctp.png/112px-%E5%AF%92%E9%B8%A6.png",
+                "img_path": "img/sr/寒鸦.png"
+            }
+        ]
+    },
+    {
+        "title": "「晴音和鸣」角色活动跃迁",
+        "type": "角色",
+        "timer": [
+            "2026/12/23 10:00:00",
+            "2027/01/13 11:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "知更鸟•晴歌",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/f/fa/jhnblbtuxw94nitgbzj7h2ugsbofuh6.png/112px-%E7%9F%A5%E6%9B%B4%E9%B8%9F%E2%80%A2%E6%99%B4%E6%AD%8C.png",
+                "img_path": "img/sr/知更鸟•晴歌.png"
+            }
+        ]
+    },
+    {
+        "title": "「流光定影」光锥活动跃迁",
+        "type": "武器",
+        "timer": [
+            "2026/12/23 10:00:00",
+            "2027/02/01 03:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "雨天请勿排班",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/f/fe/b2lug5s5mxzl8xeps9y1tuvwlhcj51c.png/112px-%E9%9B%A8%E5%A4%A9%E8%AF%B7%E5%8B%BF%E6%8E%92%E7%8F%AD.png",
+                "img_path": "img/sr/雨天请勿排班.png"
+            },
+            {
+                "title": "别让世界静下来",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/7/77/mhy5r1wuw1t7afrq79839ltm8h49uhn.png/112px-%E5%88%AB%E8%AE%A9%E4%B8%96%E7%95%8C%E9%9D%99%E4%B8%8B%E6%9D%A5.png",
+                "img_path": "img/sr/别让世界静下来.png"
+            },
+            {
+                "title": "决心如汗珠般闪耀",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/e/ee/76qzyt2plgt6nofk9hivkpj5o36ilqk.png/112px-%E5%86%B3%E5%BF%83%E5%A6%82%E6%B1%97%E7%8F%A0%E8%88%AC%E9%97%AA%E8%80%80.png",
+                "img_path": "img/sr/决心如汗珠般闪耀.png"
+            },
+            {
+                "title": "两个人的演唱会",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/b/be/tjvexsh80gj9oouco9pc6v2czwmebdh.png/112px-%E4%B8%A4%E4%B8%AA%E4%BA%BA%E7%9A%84%E6%BC%94%E5%94%B1%E4%BC%9A.png",
+                "img_path": "img/sr/两个人的演唱会.png"
+            }
+        ]
+    },
+    {
+        "title": "「流光定影」光锥活动跃迁",
+        "type": "武器",
+        "timer": [
+            "2026/12/23 10:00:00",
+            "2027/02/01 03:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "闪亮如她",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/d/d2/232j4iy0avlbczil91g9fjvkurabfkp.png/112px-%E9%97%AA%E4%BA%AE%E5%A6%82%E5%A5%B9.png",
+                "img_path": "img/sr/闪亮如她.png"
+            },
+            {
+                "title": "别让世界静下来",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/7/77/mhy5r1wuw1t7afrq79839ltm8h49uhn.png/112px-%E5%88%AB%E8%AE%A9%E4%B8%96%E7%95%8C%E9%9D%99%E4%B8%8B%E6%9D%A5.png",
+                "img_path": "img/sr/别让世界静下来.png"
+            },
+            {
+                "title": "决心如汗珠般闪耀",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/e/ee/76qzyt2plgt6nofk9hivkpj5o36ilqk.png/112px-%E5%86%B3%E5%BF%83%E5%A6%82%E6%B1%97%E7%8F%A0%E8%88%AC%E9%97%AA%E8%80%80.png",
+                "img_path": "img/sr/决心如汗珠般闪耀.png"
+            },
+            {
+                "title": "两个人的演唱会",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/b/be/tjvexsh80gj9oouco9pc6v2czwmebdh.png/112px-%E4%B8%A4%E4%B8%AA%E4%BA%BA%E7%9A%84%E6%BC%94%E5%94%B1%E4%BC%9A.png",
+                "img_path": "img/sr/两个人的演唱会.png"
+            }
+        ]
+    },
+    {
+        "title": "「溯回忆象」光锥活动跃迁",
+        "type": "武器",
+        "timer": [
+            "2026/12/23 10:00:00",
+            "2027/01/13 11:59:59"
+        ],
+        "gachas": [
+            {
+                "title": "你将起身歌唱",
+                "img": "https://patchwiki.biligame.com/images/sr/thumb/e/ee/jdjk0okt358krkoe4mgzpi3leit4xro.png/112px-%E4%BD%A0%E5%B0%86%E8%B5%B7%E8%BA%AB%E6%AD%8C%E5%94%B1.png",
+                "img_path": "img/sr/你将起身歌唱.png"
+            }
+        ]
+    }
+]
